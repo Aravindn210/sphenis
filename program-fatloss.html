@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sphenis Fitness & Fatloss | Evolve Your Performance</title>
+    <meta name="description" content="Aggressive body recomposition blending high-intensity resistance conditioning with personalized caloric tracking support and active coaching.">
+    
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="program.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dark-mode basic-theme">
+    <div class="cursor-glow"></div>
+    
+    <!-- Header/Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/logo/SPHENIS%20LOGO%202026-06.png" alt="Sphenis Logo" class="main-logo">
+            </a>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html#programs">Programs</a></li>
+                <li><a href="index.html#quiz">Quiz</a></li>
+                <li><a href="index.html#pricing">Pricing</a></li>
+            </ul>
+        </nav>
+        <div class="nav-cta" id="auth-nav-container">
+            <button class="btn btn-outline" id="login-nav-btn">Log In</button>
+        </div>
+        <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+            <i data-lucide="menu"></i>
+        </button>
+    </header>
+
+    <main>
+        <!-- Hero Banner -->
+        <section class="detail-hero" style="background-image: url('program_fatloss.png');">
+            <div class="detail-hero-content">
+                <a href="index.html#programs" class="back-link">
+                    <i data-lucide="arrow-left"></i> Back to Programs
+                </a>
+                <span class="badge">Recomposition</span>
+                <h1 class="detail-title">FITNESS & <br><span class="accent-text">FATLOSS</span></h1>
+                <p class="detail-subtitle">Shred the Excess. Command Your Energy.</p>
+            </div>
+        </section>
+
+        <!-- Detail Layout -->
+        <div class="detail-container">
+            <div class="detail-layout">
+                
+                <!-- Main Content Column -->
+                <div class="detail-content-col">
+                    
+                    <!-- Overview -->
+                    <section class="detail-section">
+                        <h2 class="detail-section-title">Program Overview</h2>
+                        <p class="detail-text">
+                            The <strong>Fitness & Fatloss</strong> plan is built to accelerate your metabolic rate and optimize body composition. We reject crash dieting and excessive empty cardio. Instead, this program builds lean muscle mass to boost passive caloric expenditure while utilizing structured resistance complexes to incinerate body fat.
+                        </p>
+                        <p class="detail-text">
+                            We support your physical efforts with active dietary assistance, helping you balance caloric inputs and outputs using modern tracking software without feeling starved.
+                        </p>
+                    </section>
+
+                    <!-- Core Pillars -->
+                    <section class="detail-section">
+                        <h2 class="detail-section-title">Program Deliverables</h2>
+                        <div class="pillars-grid">
+                            
+                            <!-- Pillar 1 -->
+                            <div class="pillar-card">
+                                <div class="pillar-header">
+                                    <div class="pillar-icon"><i data-lucide="dumbbell"></i></div>
+                                    <h4>Personalized HIRT Workouts</h4>
+                                </div>
+                                <p class="pillar-desc">High-Intensity Resistance Training blocks that burn fat while preserving lean body muscle.</p>
+                            </div>
+
+                            <!-- Pillar 2 -->
+                            <div class="pillar-card">
+                                <div class="pillar-header">
+                                    <div class="pillar-icon"><i data-lucide="apple"></i></div>
+                                    <h4>Custom Caloric Nutrition</h4>
+                                </div>
+                                <p class="pillar-desc">Caloric targets, macro ratios, and recipes tailored to your body weight and metabolic rate.</p>
+                            </div>
+
+                            <!-- Pillar 3 -->
+                            <div class="pillar-card">
+                                <div class="pillar-header">
+                                    <div class="pillar-icon"><i data-lucide="message-square"></i></div>
+                                    <h4>Daily Coach Assistance</h4>
+                                </div>
+                                <p class="pillar-desc">Daily texting access for execution reviews, adjustments, and dynamic motivation updates.</p>
+                            </div>
+
+                            <!-- Pillar 4 -->
+                            <div class="pillar-card">
+                                <div class="pillar-header">
+                                    <div class="pillar-icon"><i data-lucide="sliders"></i></div>
+                                    <h4>Calories Tracking Support</h4>
+                                </div>
+                                <p class="pillar-desc">Digital review of your caloric logs to ensure you stay in a safe, productive deficit.</p>
+                            </div>
+
+                        </div>
+                    </section>
+
+                    <!-- Interactive Workout Schedule -->
+                    <section class="detail-section">
+                        <h2 class="detail-section-title">Sample Training Days</h2>
+                        <div class="workout-schedule-card">
+                            <div class="tab-nav">
+                                <button class="tab-btn active" data-tab="1">Day 1: HIRT</button>
+                                <button class="tab-btn" data-tab="2">Day 2: Recomp</button>
+                                <button class="tab-btn" data-tab="3">Day 3: Burn</button>
+                            </div>
+
+                            <div class="tab-panes">
+                                <!-- Day 1 -->
+                                <div class="workout-pane active" id="day-1">
+                                    <div class="workout-pane-header">
+                                        <h4>Metabolic Conditioning</h4>
+                                        <span class="workout-focus">Focus: EPOC Generation</span>
+                                    </div>
+                                    <div class="exercise-list">
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Kettlebell Swings</h5>
+                                                <p class="exercise-notes">Snap hips aggressively, engage core at top.</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">4 Sets x 20 Reps</span>
+                                                <p class="exercise-rest">45s rest</p>
+                                            </div>
+                                        </div>
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Dumbbell Thrusters</h5>
+                                                <p class="exercise-notes">Full squat into overhead press in single motion.</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">4 Sets x 12 Reps</span>
+                                                <p class="exercise-rest">60s rest</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Day 2 -->
+                                <div class="workout-pane" id="day-2">
+                                    <div class="workout-pane-header">
+                                        <h4>Lower Body Recomposition</h4>
+                                        <span class="workout-focus">Focus: Muscle Density</span>
+                                    </div>
+                                    <div class="exercise-list">
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Dumbbell Goblet Squats</h5>
+                                                <p class="exercise-notes">Control descent (3s down), explode up.</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">3 Sets x 12 Reps</span>
+                                                <p class="exercise-rest">75s rest</p>
+                                            </div>
+                                        </div>
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Barbell Hip Thrusts</h5>
+                                                <p class="exercise-notes">Squeeze glutes at top for 2 seconds. Keep chin tucked.</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">4 Sets x 15 Reps</span>
+                                                <p class="exercise-rest">90s rest</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Day 3 -->
+                                <div class="workout-pane" id="day-3">
+                                    <div class="workout-pane-header">
+                                        <h4>Full Body Fat Burner</h4>
+                                        <span class="workout-focus">Focus: Heart Rate Elevators</span>
+                                    </div>
+                                    <div class="exercise-list">
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Farmer's Carries</h5>
+                                                <p class="exercise-notes">Heavy dumbbells, step fast with rigid posture.</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">4 Sets x 40m distance</span>
+                                                <p class="exercise-rest">60s rest</p>
+                                            </div>
+                                        </div>
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Burpee-to-Box-Jump</h5>
+                                                <p class="exercise-notes">Chest to ground, rebound and jump onto box.</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">4 Sets x 10 Reps</span>
+                                                <p class="exercise-rest">90s rest</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Add-on Customization -->
+                    <section class="detail-section">
+                        <h2 class="detail-section-title">Add-on Upgrades</h2>
+                        <div class="addon-selection-list">
+                            <!-- Add-on 1 -->
+                            <label class="addon-checkbox-card">
+                                <input type="checkbox" name="addons" value="nutritionist" data-price="39">
+                                <div class="addon-card-inner">
+                                    <div class="addon-card-info">
+                                        <h4>Nutritionist Consultation</h4>
+                                        <p>Virtual 1-on-1 sessions to optimize micronutrients, fullness, and prep strategies.</p>
+                                    </div>
+                                    <div class="addon-card-right">
+                                        <span class="addon-card-price">+$39/mo</span>
+                                        <div class="addon-circle"></div>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <!-- Add-on 2 -->
+                            <label class="addon-checkbox-card">
+                                <input type="checkbox" name="addons" value="physio" data-price="29">
+                                <div class="addon-card-inner">
+                                    <div class="addon-card-info">
+                                        <h4>Physiotherapist Support</h4>
+                                        <p>Corrective mobility plans to address joint load and pain during fat loss cycles.</p>
+                                    </div>
+                                    <div class="addon-card-right">
+                                        <span class="addon-card-price">+$29/mo</span>
+                                        <div class="addon-circle"></div>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <!-- Add-on 3 -->
+                            <label class="addon-checkbox-card">
+                                <input type="checkbox" name="addons" value="stress" data-price="10">
+                                <div class="addon-card-inner">
+                                    <div class="addon-card-info">
+                                        <h4>Stress & Mood Enhancement Guide</h4>
+                                        <p>Mindfulness, cortisol management, and mental health protocols during calorie restriction.</p>
+                                    </div>
+                                    <div class="addon-card-right">
+                                        <span class="addon-card-price">+$10/mo</span>
+                                        <div class="addon-circle"></div>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <!-- Add-on 4 -->
+                            <label class="addon-checkbox-card">
+                                <input type="checkbox" name="addons" value="sleep" data-price="15">
+                                <div class="addon-card-inner">
+                                    <div class="addon-card-info">
+                                        <h4>Sleep & Recovery Optimisation Guide</h4>
+                                        <p>Circadian rhythm syncing guidelines to accelerate endocrine-driven fat mobilization.</p>
+                                    </div>
+                                    <div class="addon-card-right">
+                                        <span class="addon-card-price">+$15/mo</span>
+                                        <div class="addon-circle"></div>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+                    </section>
+
+                </div>
+
+                <!-- Sticky Payment Sidebar Column -->
+                <div class="detail-sidebar-col">
+                    <div class="sticky-sidebar" data-base-price="129">
+                        <!-- Locked Overlay -->
+                        <div class="locked-overlay">
+                            <i data-lucide="lock"></i>
+                            <h4>MEMBER LOCKED</h4>
+                            <p>Please log in to view pricing, configure add-ons, and enroll.</p>
+                            <button type="button" class="btn btn-primary trigger-login-btn">Log In</button>
+                        </div>
+
+                        <!-- Sidebar Content (Blurred when locked) -->
+                        <div class="sidebar-content-wrapper">
+                            <div class="sidebar-header">
+                                <h3>FATLOSS PROGRAM</h3>
+                                <div class="price-display">
+                                    <span class="price-currency">$</span>
+                                    <span class="price-amount">129</span>
+                                    <span class="price-period">/mo</span>
+                                </div>
+                            </div>
+                            <ul class="sidebar-specs">
+                                <li><i data-lucide="check-circle"></i> Personalised HIRT Workouts</li>
+                                <li><i data-lucide="check-circle"></i> Customized Caloric Plan</li>
+                                <li><i data-lucide="check-circle"></i> Daily Text Training Assistance</li>
+                                <li><i data-lucide="check-circle"></i> Calorie Tracking Evaluation</li>
+                                <li><i data-lucide="check-circle"></i> Weekly Live Sessions</li>
+                                <li><i data-lucide="check-circle"></i> Guidance E-Book & Shred Manual</li>
+                            </ul>
+                            
+                            <form id="standard-checkout-form" class="checkout-form">
+                                <div class="form-group">
+                                    <label for="card-name">Cardholder Name</label>
+                                    <input type="text" id="card-name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="card-num">Card Number</label>
+                                    <input type="text" id="card-num" placeholder="•••• •••• •••• ••••" required>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="card-expiry">Expiry Date</label>
+                                        <input type="text" id="card-expiry" placeholder="MM/YY" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="card-cvv">CVV</label>
+                                        <input type="password" id="card-cvv" placeholder="•••" maxlength="3" required>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-sidebar-checkout">Enroll Now</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="assets/logo/SPHENIS%20LOGO%202026-01.png" alt="Sphenis" class="footer-logo">
+                <p class="footer-desc">Master your environment with the stamina of a champion. Sphenis Performance Labs engineered the ultimate endurance and strength conditioning programs for athletes who demand more from their training.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#programs">Programs</a></li>
+                        <li><a href="index.html#quiz">Quiz</a></li>
+                        <li><a href="admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sphenis Performance Labs. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Confirmation Modal Overlay -->
+    <div class="modal-overlay" id="confirmation-modal">
+        <div class="modal-card">
+            <div class="modal-icon"><i data-lucide="check-circle-2"></i></div>
+            <h3>REGISTRATION COMPLETE</h3>
+            <p>Welcome to Sphenis Fitness & Fatloss. Your checkout was successful. Please check your email for the Onboarding Intake Form and your E-Book guide so we can initialize your conditioning coaching.</p>
+            <a href="index.html" class="btn btn-primary" style="display: block; text-decoration: none;">Return Home</a>
+        </div>
+    </div>
+
+    <!-- Member Login Modal Overlay -->
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal-card">
+            <div class="modal-icon"><i data-lucide="lock"></i></div>
+            <h3>MEMBER LOGIN</h3>
+            <p>Sign in to access performance diagnostics, configure plan add-ons, and enroll in coaching.</p>
+            <form id="login-form" class="checkout-form">
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" placeholder="alex@performance.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Sign In</button>
+                <button type="button" class="btn btn-secondary close-modal-btn" style="width: 100%; margin-top: 0.5rem; margin-left: 0;">Cancel</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating Contact Panel -->
+    <div class="floating-contact">
+        <a href="tel:+1234567890" class="floating-btn btn-call" aria-label="Call Us">
+            <i data-lucide="phone"></i>
+        </a>
+        <a href="https://wa.me/1234567890" target="_blank" class="floating-btn btn-whatsapp" aria-label="Chat on WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.458L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.97-1.861-1.867-4.333-2.897-6.974-2.898-5.444 0-9.87 4.37-9.874 9.8.001 1.95.507 3.856 1.47 5.56l-.965 3.525 3.606-.948zm10.233-6.88c-.287-.144-1.7-.84-1.967-.938-.267-.097-.461-.144-.656.144-.195.288-.755.952-.924 1.14-.17.19-.338.21-.625.067-.287-.144-1.21-.447-2.306-1.428-.853-.76-1.428-1.7-1.595-1.986-.168-.287-.018-.441.125-.583.13-.127.287-.336.43-.504.143-.168.19-.288.286-.48.096-.19.048-.36-.024-.503-.072-.143-.656-1.58-.9-2.17-.236-.575-.478-.497-.656-.506-.17-.008-.364-.01-.559-.01-.195 0-.514.073-.78.36-.268.288-1.021 1.001-1.021 2.441 0 1.44 1.047 2.832 1.193 3.023.145.19 2.062 3.149 4.996 4.417.697.302 1.24.482 1.66.617.7.223 1.338.192 1.843.116.562-.085 1.7-.696 1.942-1.37.243-.675.243-1.25.17-1.37-.074-.116-.268-.19-.555-.333z"/></svg>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+    <script src="program.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

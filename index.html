@@ -12,11 +12,23 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="program.css">
     
     <!-- Lucide Icons for better visual quiz -->
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
-<body class="dark-mode">
+<body class="dark-mode loading">
+    <!-- Sleek Simple Preloader -->
+    <div id="preloader">
+        <div class="preloader-shutter shutter-top"></div>
+        <div class="preloader-shutter shutter-bottom"></div>
+        <div class="preloader-wrap">
+            <div class="preloader-center">
+                <img src="assets/logo/SPHENIS%20LOGO%202026-03.png" alt="Sphenis Logo" class="preloader-logo">
+            </div>
+        </div>
+    </div>
+
     <div class="cursor-glow"></div>
     
     <header class="navbar">
@@ -30,8 +42,8 @@
                 <li><a href="#pricing">Pricing</a></li>
             </ul>
         </nav>
-        <div class="nav-cta">
-            <a href="#quiz" class="btn btn-outline">Join the Elite</a>
+        <div class="nav-cta" id="auth-nav-container">
+            <button class="btn btn-outline" id="login-nav-btn">Log In</button>
         </div>
         <button class="mobile-nav-toggle" aria-label="Toggle navigation">
             <i data-lucide="menu"></i>
@@ -48,7 +60,7 @@
                 <p class="hero-subtitle">Master your environment with the stamina of a champion. Data-driven training for the relentless.</p>
                 <div class="hero-actions">
                     <button class="btn btn-primary" onclick="scrollToQuiz()">GET STARTED</button>
-                    <button class="btn btn-secondary">VIEW PROGRAMS</button>
+                    <button class="btn btn-secondary" onclick="document.querySelector('#programs').scrollIntoView({ behavior: 'smooth' })">VIEW PROGRAMS</button>
                 </div>
             </div>
             <div class="hero-scroll-indicator">
@@ -66,19 +78,19 @@
             
             <div class="program-grid">
                 <!-- Basic -->
-                <div class="program-card">
+                <a href="program-basic.html" class="program-card basic-card">
                     <div class="card-image-wrapper">
                         <img src="program_basic.png" alt="Basic Program">
                     </div>
                     <div class="card-content">
                         <h3>BASIC</h3>
                         <p>Essential fundamentals for building a sustainable foundation.</p>
-                        <a href="#" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+                        <span class="learn-more">Learn More <i data-lucide="arrow-right"></i></span>
                     </div>
-                </div>
+                </a>
 
                 <!-- Elite (Upsell) -->
-                <div class="program-card elite-card">
+                <a href="program-elite.html" class="program-card elite-card">
                     <div class="card-image-wrapper">
                         <img src="program_elite_1778701408629.png" alt="Elite Program">
                         <div class="premium-badge">PREMIUM</div>
@@ -86,57 +98,57 @@
                     <div class="card-content">
                         <h3>ELITE</h3>
                         <p>High-touch personalized coaching with 24/7 support.</p>
-                        <a href="#" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+                        <span class="learn-more">Learn More <i data-lucide="arrow-right"></i></span>
                     </div>
-                </div>
+                </a>
 
                 <!-- Family Fitness -->
-                <div class="program-card">
+                <a href="program-family.html" class="program-card">
                     <div class="card-image-wrapper">
                         <img src="program_family.png" alt="Family Fitness">
                     </div>
                     <div class="card-content">
                         <h3>FAMILY FITNESS</h3>
                         <p>Group-focused endurance for the whole pack.</p>
-                        <a href="#" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+                        <span class="learn-more">Learn More <i data-lucide="arrow-right"></i></span>
                     </div>
-                </div>
+                </a>
 
                 <!-- Strength & Muscle -->
-                <div class="program-card">
+                <a href="program-strength.html" class="program-card">
                     <div class="card-image-wrapper">
                         <img src="program_strength_1778701463579.png" alt="Strength & Muscle">
                     </div>
                     <div class="card-content">
                         <h3>STRENGTH & MUSCLE</h3>
                         <p>Focused on raw power and hypertrophy.</p>
-                        <a href="#" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+                        <span class="learn-more">Learn More <i data-lucide="arrow-right"></i></span>
                     </div>
-                </div>
+                </a>
 
                 <!-- Fitness & Fatloss -->
-                <div class="program-card">
+                <a href="program-fatloss.html" class="program-card">
                     <div class="card-image-wrapper">
                         <img src="program_fatloss.png" alt="Fitness & Fatloss">
                     </div>
                     <div class="card-content">
                         <h3>FITNESS & FATLOSS</h3>
                         <p>Aggressive metabolic conditioning and weight management.</p>
-                        <a href="#" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+                        <span class="learn-more">Learn More <i data-lucide="arrow-right"></i></span>
                     </div>
-                </div>
+                </a>
 
                 <!-- Performance & Endurance -->
-                <div class="program-card">
+                <a href="program-performance.html" class="program-card">
                     <div class="card-image-wrapper">
                         <img src="hero_athlete_1778701090959.png" alt="Performance & Endurance">
                     </div>
                     <div class="card-content">
                         <h3>PERFORMANCE & ENDURANCE</h3>
                         <p>Unmatched stamina for competitive athletes.</p>
-                        <a href="#" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+                        <span class="learn-more">Learn More <i data-lucide="arrow-right"></i></span>
                     </div>
-                </div>
+                </a>
             </div>
         </section>
 
@@ -150,102 +162,181 @@
                     <div class="quiz-steps">
                         <div class="step active" data-step="1">01 Goal</div>
                         <div class="step" data-step="2">02 Speed</div>
-                        <div class="step" data-step="3">03 Level</div>
+                        <div class="step" data-step="3">03 Commit</div>
+                        <div class="step" data-step="4">04 Level</div>
+                        <div class="step" data-step="5">05 Feel</div>
                     </div>
                 </div>
                 
                 <div class="quiz-form-wrapper">
                     <div class="progress-bar">
-                        <div class="progress-fill" style="width: 33%"></div>
+                        <div class="progress-fill" style="width: 20%"></div>
                     </div>
                     
                     <form id="onboarding-quiz">
-                        <!-- Step 1 -->
+                        <!-- Step 1: Goal -->
                         <div class="quiz-step-content active" id="step-1">
                             <h3>What is your primary fitness goal?</h3>
                             <div class="option-grid">
                                 <label class="option-card">
-                                    <input type="radio" name="goal" value="fatloss">
+                                    <input type="radio" name="goal" value="fatloss" required>
                                     <div class="option-inner">
                                         <i data-lucide="flame"></i>
                                         <span>Fat Loss</span>
                                     </div>
                                 </label>
                                 <label class="option-card">
-                                    <input type="radio" name="goal" value="strength">
-                                    <div class="option-inner">
-                                        <i data-lucide="dumbbell"></i>
-                                        <span>Strength</span>
-                                    </div>
-                                </label>
-                                <label class="option-card">
-                                    <input type="radio" name="goal" value="performance">
-                                    <div class="option-inner">
-                                        <i data-lucide="zap"></i>
-                                        <span>Endurance</span>
-                                    </div>
-                                </label>
-                                <label class="option-card">
                                     <input type="radio" name="goal" value="muscle">
                                     <div class="option-inner">
-                                        <i data-lucide="shield"></i>
+                                        <i data-lucide="dumbbell"></i>
                                         <span>Muscle Gain</span>
+                                    </div>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="goal" value="strength">
+                                    <div class="option-inner">
+                                        <i data-lucide="shield"></i>
+                                        <span>Strength Improvement</span>
+                                    </div>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="goal" value="general">
+                                    <div class="option-inner">
+                                        <i data-lucide="heart"></i>
+                                        <span>General Fitness / Health</span>
+                                    </div>
+                                </label>
+                                <label class="option-card" style="grid-column: span 2;">
+                                    <input type="radio" name="goal" value="rehab">
+                                    <div class="option-inner" style="display: flex; align-items: center; justify-content: center; gap: 15px; padding: 20px;">
+                                        <i data-lucide="activity" style="margin-bottom: 0;"></i>
+                                        <span style="font-size: 0.95rem;">Rehab / Injury Recovery</span>
                                     </div>
                                 </label>
                             </div>
                         </div>
 
-                        <!-- Step 2 (Hidden) -->
+                        <!-- Step 2: Speed (Hidden) -->
                         <div class="quiz-step-content" id="step-2">
                             <h3>How fast do you want results?</h3>
                             <div class="option-list">
                                 <label class="option-row">
                                     <input type="radio" name="speed" value="steady">
                                     <div class="option-row-inner">
-                                        <span>Steady & Sustainable</span>
+                                        <span>Slow & Sustainable</span>
                                         <div class="check"></div>
                                     </div>
                                 </label>
                                 <label class="option-row">
-                                    <input type="radio" name="speed" value="fast">
+                                    <input type="radio" name="speed" value="moderate">
                                     <div class="option-row-inner">
-                                        <span>Accelerated Growth</span>
+                                        <span>Moderate Pace</span>
                                         <div class="check"></div>
                                     </div>
                                 </label>
                                 <label class="option-row">
-                                    <input type="radio" name="speed" value="elite">
+                                    <input type="radio" name="speed" value="aggressive">
                                     <div class="option-row-inner">
-                                        <span>Maximum Intensity</span>
+                                        <span>Aggressive (Short-Term focus)</span>
                                         <div class="check"></div>
                                     </div>
                                 </label>
                             </div>
                         </div>
 
-                        <!-- Step 3 (Hidden) -->
+                        <!-- Step 3: Commitment (Hidden) -->
                         <div class="quiz-step-content" id="step-3">
-                            <h3>Current training level?</h3>
+                            <h3>How serious are you about committing?</h3>
+                            <div class="option-list">
+                                <label class="option-row">
+                                    <input type="radio" name="commitment" value="exploring">
+                                    <div class="option-row-inner">
+                                        <span>Just exploring options</span>
+                                        <div class="check"></div>
+                                    </div>
+                                </label>
+                                <label class="option-row">
+                                    <input type="radio" name="commitment" value="somewhat">
+                                    <div class="option-row-inner">
+                                        <span>Somewhat serious about starting</span>
+                                        <div class="check"></div>
+                                    </div>
+                                </label>
+                                <label class="option-row">
+                                    <input type="radio" name="commitment" value="very">
+                                    <div class="option-row-inner">
+                                        <span>Very serious about committing</span>
+                                        <div class="check"></div>
+                                    </div>
+                                </label>
+                                <label class="option-row">
+                                    <input type="radio" name="commitment" value="fully">
+                                    <div class="option-row-inner">
+                                        <span>Fully committed to extreme change</span>
+                                        <div class="check"></div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Step 4: Training Level (Hidden) -->
+                        <div class="quiz-step-content" id="step-4">
+                            <h3>What is your current training level?</h3>
                             <div class="option-list">
                                 <label class="option-row">
                                     <input type="radio" name="level" value="beginner">
                                     <div class="option-row-inner">
-                                        <span>Beginner (0-1 years)</span>
+                                        <span>Beginner (Never trained or &lt;6 months)</span>
                                         <div class="check"></div>
                                     </div>
                                 </label>
                                 <label class="option-row">
                                     <input type="radio" name="level" value="intermediate">
                                     <div class="option-row-inner">
-                                        <span>Intermediate (1-3 years)</span>
+                                        <span>Intermediate (6–24 months)</span>
                                         <div class="check"></div>
                                     </div>
                                 </label>
                                 <label class="option-row">
                                     <input type="radio" name="level" value="advanced">
                                     <div class="option-row-inner">
-                                        <span>Advanced (3+ years)</span>
+                                        <span>Advanced (2+ years of consistent training)</span>
                                         <div class="check"></div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Step 5: Feeling (Hidden) -->
+                        <div class="quiz-step-content" id="step-5">
+                            <h3>What do you MOST want to feel in your body?</h3>
+                            <div class="option-grid">
+                                <label class="option-card">
+                                    <input type="radio" name="feeling" value="clothes">
+                                    <div class="option-inner">
+                                        <i data-lucide="smile"></i>
+                                        <span>Confident in Clothes</span>
+                                    </div>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="feeling" value="power">
+                                    <div class="option-inner">
+                                        <i data-lucide="swords"></i>
+                                        <span>Strong & Powerful</span>
+                                    </div>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="feeling" value="athletic">
+                                    <div class="option-inner">
+                                        <i data-lucide="sparkles"></i>
+                                        <span>Lean & Athletic</span>
+                                    </div>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="feeling" value="energy">
+                                    <div class="option-inner">
+                                        <i data-lucide="battery-charging"></i>
+                                        <span>Energetic & Alert</span>
                                     </div>
                                 </label>
                             </div>
@@ -366,15 +457,15 @@
                     <ul>
                         <li><a href="#">About</a></li>
                         <li><a href="#">Careers</a></li>
-                        <li><a href="#">Ethics</a></li>
+                        <li><a href="admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a></li>
                     </ul>
                 </div>
                 <div class="link-group">
                     <h4>Programs</h4>
                     <ul>
-                        <li><a href="#">Elite</a></li>
-                        <li><a href="#">Strength</a></li>
-                        <li><a href="#">Fat Loss</a></li>
+                        <li><a href="program-elite.html">Elite</a></li>
+                        <li><a href="program-strength.html">Strength</a></li>
+                        <li><a href="program-fatloss.html">Fat Loss</a></li>
                     </ul>
                 </div>
             </div>
@@ -392,6 +483,41 @@
         <a href="https://wa.me/1234567890" target="_blank" class="floating-btn btn-whatsapp" aria-label="Chat on WhatsApp">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.458L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.97-1.861-1.867-4.333-2.897-6.974-2.898-5.444 0-9.87 4.37-9.874 9.8.001 1.95.507 3.856 1.47 5.56l-.965 3.525 3.606-.948zm10.233-6.88c-.287-.144-1.7-.84-1.967-.938-.267-.097-.461-.144-.656.144-.195.288-.755.952-.924 1.14-.17.19-.338.21-.625.067-.287-.144-1.21-.447-2.306-1.428-.853-.76-1.428-1.7-1.595-1.986-.168-.287-.018-.441.125-.583.13-.127.287-.336.43-.504.143-.168.19-.288.286-.48.096-.19.048-.36-.024-.503-.072-.143-.656-1.58-.9-2.17-.236-.575-.478-.497-.656-.506-.17-.008-.364-.01-.559-.01-.195 0-.514.073-.78.36-.268.288-1.021 1.001-1.021 2.441 0 1.44 1.047 2.832 1.193 3.023.145.19 2.062 3.149 4.996 4.417.697.302 1.24.482 1.66.617.7.223 1.338.192 1.843.116.562-.085 1.7-.696 1.942-1.37.243-.675.243-1.25.17-1.37-.074-.116-.268-.19-.555-.333z"/></svg>
         </a>
+    </div>
+
+    <!-- Smart Recommendation Modal Overlay -->
+    <div class="modal-overlay" id="quiz-result-modal">
+        <div class="modal-card">
+            <div class="modal-icon"><i data-lucide="award"></i></div>
+            <div class="result-badge">YOUR RECOMMENDED PATH</div>
+            <h3 class="result-program-title" id="recommendation-title">FITNESS & FATLOSS</h3>
+            <p class="result-desc" id="recommendation-desc">Based on your goals and training level, we have identified your ideal path.</p>
+            <div class="modal-actions">
+                <a href="#" class="btn btn-primary" id="recommendation-link">EXPLORE PROGRAM</a>
+                <button class="btn btn-secondary close-modal-btn" type="button">RETAKE QUIZ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Member Login Modal Overlay -->
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal-card">
+            <div class="modal-icon"><i data-lucide="lock"></i></div>
+            <h3>MEMBER LOGIN</h3>
+            <p>Sign in to access performance diagnostics, configure plan add-ons, and enroll in coaching.</p>
+            <form id="login-form" class="checkout-form">
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" placeholder="alex@performance.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Sign In</button>
+                <button type="button" class="btn btn-secondary close-modal-btn" style="width: 100%; margin-top: 0.5rem; margin-left: 0;">Cancel</button>
+            </form>
+        </div>
     </div>
 
     <script src="main.js"></script>

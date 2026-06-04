@@ -16,7 +16,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    cursor: none; /* We'll use a custom cursor */
 }
 
 html {
@@ -278,11 +277,25 @@ nav a:hover {
     overflow: hidden;
     transition: var(--transition);
     position: relative;
+    display: block;
+    text-decoration: none;
+    color: inherit;
 }
 
 .program-card:hover {
     border-color: var(--accent);
     transform: translateY(-10px);
+    box-shadow: 0 10px 20px var(--accent-glow);
+}
+
+.basic-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--accent), transparent);
 }
 
 .card-image-wrapper {
@@ -343,8 +356,9 @@ nav a:hover {
 
 /* Elite Upsell Card */
 .elite-card {
-    background: linear-gradient(135deg, #121212 0%, #1a1a1a 100%);
-    box-shadow: 0 0 40px rgba(204, 255, 0, 0.05);
+    background: linear-gradient(135deg, #121212 0%, #1c1810 100%);
+    box-shadow: 0 0 40px rgba(229, 193, 88, 0.06);
+    border-color: rgba(229, 193, 88, 0.2);
 }
 
 .elite-card::before {
@@ -354,7 +368,25 @@ nav a:hover {
     left: 0;
     right: 0;
     height: 2px;
-    background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    background: linear-gradient(90deg, transparent, #E5C158, transparent);
+}
+
+.elite-card:hover {
+    border-color: #E5C158;
+    box-shadow: 0 10px 25px rgba(229, 193, 88, 0.15);
+}
+
+.elite-card .premium-badge {
+    background: #E5C158;
+    color: var(--bg-dark);
+}
+
+.elite-card h3 {
+    color: #E5C158;
+}
+
+.elite-card .learn-more {
+    color: #E5C158;
 }
 
 /* Quiz Section */
@@ -1119,4 +1151,172 @@ nav a:hover {
         max-width: 320px;
         margin: 0 auto;
     }
+}
+
+/* ==========================================================================
+   PREMIUM CINEMATIC SHUTTER PRELOADER STYLE
+   ========================================================================== */
+body.loading {
+    overflow: hidden;
+    height: 100vh;
+}
+
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    transition: visibility 0.8s;
+}
+
+.preloader-shutter {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 50.5%; /* overlapping slightly to prevent gaps */
+    background: #0A0A0A;
+    z-index: 1;
+    transition: transform 0.8s cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.shutter-top {
+    top: 0;
+    transform-origin: top;
+}
+
+.shutter-bottom {
+    bottom: 0;
+    transform-origin: bottom;
+}
+
+.preloader-wrap {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 320px;
+    height: 320px;
+    z-index: 2;
+    transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Sleek Logo Glow Preloader Styling */
+.preloader-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.preloader-logo {
+    width: 280px;
+    height: auto;
+    max-width: 90vw;
+    filter: brightness(1.5) drop-shadow(0 0 15px rgba(118, 159, 99, 0.4));
+    animation: preloaderPulseLogo 2.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    transition: var(--transition);
+}
+
+/* Complete animations */
+#preloader.complete {
+    visibility: hidden;
+    pointer-events: none;
+}
+
+#preloader.complete .shutter-top {
+    transform: translateY(-100%);
+}
+
+#preloader.complete .shutter-bottom {
+    transform: translateY(100%);
+}
+
+#preloader.complete .preloader-wrap {
+    opacity: 0;
+    transform: scale(0.92);
+}
+
+
+@keyframes preloaderPulseLogo {
+    0%, 100% {
+        transform: scale(1);
+        filter: brightness(1.3) drop-shadow(0 0 8px rgba(118, 159, 99, 0.3));
+        opacity: 0.85;
+    }
+    50% {
+        transform: scale(1.04);
+        filter: brightness(1.7) drop-shadow(0 0 25px rgba(118, 159, 99, 0.7));
+        opacity: 1;
+    }
+}
+
+/* ==========================================================================
+   AUTHENTICATION SHUTTERS & LOCKS
+   ========================================================================== */
+.locked-overlay {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2.2rem;
+    text-align: center;
+    z-index: 5;
+    background: rgba(18, 18, 18, 0.4);
+    backdrop-filter: blur(4px);
+    border-radius: 16px;
+    border: 1px dashed rgba(255, 255, 255, 0.15);
+}
+
+.sticky-sidebar.is-locked .locked-overlay {
+    display: flex;
+    animation: fadeIn 0.4s ease;
+}
+
+.sticky-sidebar.is-locked .sidebar-content-wrapper {
+    filter: blur(8px);
+    opacity: 0.15;
+    pointer-events: none;
+    user-select: none;
+}
+
+.locked-overlay i, .locked-overlay svg {
+    color: var(--accent);
+    margin-bottom: 1.2rem;
+    filter: drop-shadow(0 0 8px var(--accent-glow));
+}
+
+.locked-overlay h4 {
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.locked-overlay p {
+    font-size: 0.8rem;
+    color: var(--text-dim);
+    line-height: 1.5;
+    margin-bottom: 1.8rem;
+}
+
+/* Hide floating contact when logged out */
+.floating-contact {
+    display: none !important;
+}
+
+body.logged-in .floating-contact {
+    display: flex !important;
 }

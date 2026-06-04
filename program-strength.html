@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sphenis Strength & Muscle | Evolve Your Performance</title>
+    <meta name="description" content="Hypertrophy and strength-focused progressive overloading. Form critiques, lifting clinics, and custom nutrition targeting raw power.">
+    
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="program.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dark-mode basic-theme">
+    <div class="cursor-glow"></div>
+    
+    <!-- Header/Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/logo/SPHENIS%20LOGO%202026-06.png" alt="Sphenis Logo" class="main-logo">
+            </a>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html#programs">Programs</a></li>
+                <li><a href="index.html#quiz">Quiz</a></li>
+                <li><a href="index.html#pricing">Pricing</a></li>
+            </ul>
+        </nav>
+        <div class="nav-cta" id="auth-nav-container">
+            <button class="btn btn-outline" id="login-nav-btn">Log In</button>
+        </div>
+        <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+            <i data-lucide="menu"></i>
+        </button>
+    </header>
+
+    <main>
+        <!-- Hero Banner -->
+        <section class="detail-hero" style="background-image: url('program_strength_1778701463579.png');">
+            <div class="detail-hero-content">
+                <a href="index.html#programs" class="back-link">
+                    <i data-lucide="arrow-left"></i> Back to Programs
+                </a>
+                <span class="badge">Hypertrophy & Power</span>
+                <h1 class="detail-title">STRENGTH & <br><span class="accent-text">MUSCLE</span></h1>
+                <p class="detail-subtitle">Raw Power. Unyielding Mass.</p>
+            </div>
+        </section>
+
+        <!-- Detail Layout -->
+        <div class="detail-container">
+            <div class="detail-layout">
+                
+                <!-- Main Content Column -->
+                <div class="detail-content-col">
+                    
+                    <!-- Overview -->
+                    <section class="detail-section">
+                        <h2 class="detail-section-title">Program Overview</h2>
+                        <p class="detail-text">
+                            The <strong>Strength & Muscle</strong> program is built for athletes who want to pack on functional mass and lift heavy. We don't believe in vanity exercises. This program centers on the compound lifts that recruit the largest muscle groups (Squats, Bench Press, Deadlifts, and Overhead Presses), structured around progressive overload.
+                        </p>
+                        <p class="detail-text">
+                            By focusing on mechanical tension, volume progression, and proper execution, we help you break plateaus safely. Your heavy lifts will be evaluated by coaching staff through form video feedback.
+                        </p>
+                    </section>
+
+                    <!-- Core Pillars -->
+                    <section class="detail-section">
+                        <h2 class="detail-section-title">What is Included</h2>
+                        <div class="pillars-grid">
+                            
+                            <!-- Pillar 1 -->
+                            <div class="pillar-card">
+                                <div class="pillar-header">
+                                    <div class="pillar-icon"><i data-lucide="shield"></i></div>
+                                    <h4>Overload Lifting Plans</h4>
+                                </div>
+                                <p class="pillar-desc">Custom resistance schedules built on 1RM percentages, mechanical tension, and accessory hypertrophy.</p>
+                            </div>
+
+                            <!-- Pillar 2 -->
+                            <div class="pillar-card">
+                                <div class="pillar-header">
+                                    <div class="pillar-icon"><i data-lucide="beef"></i></div>
+                                    <h4>Hypercaloric Diet Matrix</h4>
+                                </div>
+                                <p class="pillar-desc">Meal structures engineered to support cellular muscle synthesis and positive nitrogen balances.</p>
+                            </div>
+
+                            <!-- Pillar 3 -->
+                            <div class="pillar-card">
+                                <div class="pillar-header">
+                                    <div class="pillar-icon"><i data-lucide="video"></i></div>
+                                    <h4>Lifting Form Review</h4>
+                                </div>
+                                <p class="pillar-desc">Direct daily feedback. Send video logs of your heaviest sets to coaches for biomechanical reviews.</p>
+                            </div>
+
+                            <!-- Pillar 4 -->
+                            <div class="pillar-card">
+                                <div class="pillar-header">
+                                    <div class="pillar-icon"><i data-lucide="users"></i></div>
+                                    <h4>Weekly Live lifting Clinics</h4>
+                                </div>
+                                <p class="pillar-desc">Live virtual interactive lifting clinics to tune your deadlift, bench, and squat biomechanics.</p>
+                            </div>
+
+                        </div>
+                    </section>
+
+                    <!-- Interactive Workout Schedule -->
+                    <section class="detail-section">
+                        <h2 class="detail-section-title">Sample Strength Split</h2>
+                        <div class="workout-schedule-card">
+                            <div class="tab-nav">
+                                <button class="tab-btn active" data-tab="1">Day 1: Max Lower</button>
+                                <button class="tab-btn" data-tab="2">Day 2: Max Upper</button>
+                                <button class="tab-btn" data-tab="3">Day 3: Hyper Lower</button>
+                                <button class="tab-btn" data-tab="4">Day 4: Hyper Upper</button>
+                            </div>
+
+                            <div class="tab-panes">
+                                <!-- Day 1 -->
+                                <div class="workout-pane active" id="day-1">
+                                    <div class="workout-pane-header">
+                                        <h4>Max Effort Lower</h4>
+                                        <span class="workout-focus">Focus: Absolute Strength</span>
+                                    </div>
+                                    <div class="exercise-list">
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Barbell Back Squats</h5>
+                                                <p class="exercise-notes">Descend below parallel. Maintain neutral lower back.</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">5 Sets x 3 Reps (85% 1RM)</span>
+                                                <p class="exercise-rest">180s rest</p>
+                                            </div>
+                                        </div>
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Deficit Barbell Deadlifts</h5>
+                                                <p class="exercise-notes">Stand on a 2-inch block. Tighten lats before pull.</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">3 Sets x 5 Reps (75% 1RM)</span>
+                                                <p class="exercise-rest">180s rest</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Day 2 -->
+                                <div class="workout-pane" id="day-2">
+                                    <div class="workout-pane-header">
+                                        <h4>Max Effort Upper</h4>
+                                        <span class="workout-focus">Focus: Pressing Power</span>
+                                    </div>
+                                    <div class="exercise-list">
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Barbell Bench Press</h5>
+                                                <p class="exercise-notes">Retract shoulder blades, plant feet firmly, drive up.</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">5 Sets x 3 Reps (85% 1RM)</span>
+                                                <p class="exercise-rest">180s rest</p>
+                                            </div>
+                                        </div>
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Weighted Chin-Ups</h5>
+                                                <p class="exercise-notes">Full hang to chin over bar. Squeeze shoulder blades.</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">4 Sets x 6 Reps (Weighted)</span>
+                                                <p class="exercise-rest">120s rest</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Day 3 -->
+                                <div class="workout-pane" id="day-3">
+                                    <div class="workout-pane-header">
+                                        <h4>Hypertrophy Lower</h4>
+                                        <span class="workout-focus">Focus: Volume & Pump</span>
+                                    </div>
+                                    <div class="exercise-list">
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Leg Press (Wide stance)</h5>
+                                                <p class="exercise-notes">Do not allow lower back to lift off pad.</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">4 Sets x 12 Reps</span>
+                                                <p class="exercise-rest">90s rest</p>
+                                            </div>
+                                        </div>
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Dumbbell Romanian Deadlifts</h5>
+                                                <p class="exercise-notes">Slow stretch on hamstrings (3s down).</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">3 Sets x 10 Reps</span>
+                                                <p class="exercise-rest">90s rest</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Day 4 -->
+                                <div class="workout-pane" id="day-4">
+                                    <div class="workout-pane-header">
+                                        <h4>Hypertrophy Upper</h4>
+                                        <span class="workout-focus">Focus: Muscular Width & Density</span>
+                                    </div>
+                                    <div class="exercise-list">
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Incline Dumbbell Press</h5>
+                                                <p class="exercise-notes">45 degree bench incline. Keep elbows tucked.</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">4 Sets x 10 Reps</span>
+                                                <p class="exercise-rest">90s rest</p>
+                                            </div>
+                                        </div>
+                                        <div class="exercise-item">
+                                            <div class="exercise-info">
+                                                <h5>Seated Cable Rows</h5>
+                                                <p class="exercise-notes">Squeeze mid-back at contraction. Controlled negative.</p>
+                                            </div>
+                                            <div class="exercise-stats">
+                                                <span class="exercise-sets-reps">3 Sets x 12 Reps</span>
+                                                <p class="exercise-rest">75s rest</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Add-on Customization -->
+                    <section class="detail-section">
+                        <h2 class="detail-section-title">Add-on Upgrades</h2>
+                        <div class="addon-selection-list">
+                            <!-- Add-on 1 -->
+                            <label class="addon-checkbox-card">
+                                <input type="checkbox" name="addons" value="nutritionist" data-price="39">
+                                <div class="addon-card-inner">
+                                    <div class="addon-card-info">
+                                        <h4>Nutritionist Consultation</h4>
+                                        <p>Virtual 1-on-1 consultations to align protein structures, supplement timing, and surplus ratios.</p>
+                                    </div>
+                                    <div class="addon-card-right">
+                                        <span class="addon-card-price">+$39/mo</span>
+                                        <div class="addon-circle"></div>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <!-- Add-on 2 -->
+                            <label class="addon-checkbox-card">
+                                <input type="checkbox" name="addons" value="physio" data-price="29">
+                                <div class="addon-card-inner">
+                                    <div class="addon-card-info">
+                                        <h4>Physiotherapist Support</h4>
+                                        <p>Corrective joint plans to protect your shoulders, knees, and spine during heavy loads.</p>
+                                    </div>
+                                    <div class="addon-card-right">
+                                        <span class="addon-card-price">+$29/mo</span>
+                                        <div class="addon-circle"></div>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <!-- Add-on 3 -->
+                            <label class="addon-checkbox-card">
+                                <input type="checkbox" name="addons" value="mobility" data-price="15">
+                                <div class="addon-card-inner">
+                                    <div class="addon-card-info">
+                                        <h4>Mobility & Flexibility Program</h4>
+                                        <p>Custom daily stretches to improve squat depth, overhead reach, and thoracic rotation.</p>
+                                    </div>
+                                    <div class="addon-card-right">
+                                        <span class="addon-card-price">+$15/mo</span>
+                                        <div class="addon-circle"></div>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <!-- Add-on 4 -->
+                            <label class="addon-checkbox-card">
+                                <input type="checkbox" name="addons" value="sleep" data-price="15">
+                                <div class="addon-card-inner">
+                                    <div class="addon-card-info">
+                                        <h4>Sleep & Recovery Optimisation Guide</h4>
+                                        <p>Establishing sleep cycles and cold contrast templates to maximize testosterone and growth hormone output.</p>
+                                    </div>
+                                    <div class="addon-card-right">
+                                        <span class="addon-card-price">+$15/mo</span>
+                                        <div class="addon-circle"></div>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+                    </section>
+
+                </div>
+
+                <!-- Sticky Payment Sidebar Column -->
+                <div class="detail-sidebar-col">
+                    <div class="sticky-sidebar" data-base-price="139">
+                        <!-- Locked Overlay -->
+                        <div class="locked-overlay">
+                            <i data-lucide="lock"></i>
+                            <h4>MEMBER LOCKED</h4>
+                            <p>Please log in to view pricing, configure add-ons, and enroll.</p>
+                            <button type="button" class="btn btn-primary trigger-login-btn">Log In</button>
+                        </div>
+
+                        <!-- Sidebar Content (Blurred when locked) -->
+                        <div class="sidebar-content-wrapper">
+                            <div class="sidebar-header">
+                                <h3>STRENGTH BASE</h3>
+                                <div class="price-display">
+                                    <span class="price-currency">$</span>
+                                    <span class="price-amount">139</span>
+                                    <span class="price-period">/mo</span>
+                                </div>
+                            </div>
+                            <ul class="sidebar-specs">
+                                <li><i data-lucide="check-circle"></i> Overload Bench/Squat/Deadlift Plan</li>
+                                <li><i data-lucide="check-circle"></i> Customized Hypercaloric Nutrition</li>
+                                <li><i data-lucide="check-circle"></i> Video Form Critique & Reviews</li>
+                                <li><i data-lucide="check-circle"></i> Weekly Live Biomechanics Clinics</li>
+                                <li><i data-lucide="check-circle"></i> Strength Guidance E-Book</li>
+                            </ul>
+                            
+                            <form id="standard-checkout-form" class="checkout-form">
+                                <div class="form-group">
+                                    <label for="card-name">Cardholder Name</label>
+                                    <input type="text" id="card-name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="card-num">Card Number</label>
+                                    <input type="text" id="card-num" placeholder="•••• •••• •••• ••••" required>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="card-expiry">Expiry Date</label>
+                                        <input type="text" id="card-expiry" placeholder="MM/YY" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="card-cvv">CVV</label>
+                                        <input type="password" id="card-cvv" placeholder="•••" maxlength="3" required>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-sidebar-checkout">Enroll Now</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="assets/logo/SPHENIS%20LOGO%202026-01.png" alt="Sphenis" class="footer-logo">
+                <p class="footer-desc">Master your environment with the stamina of a champion. Sphenis Performance Labs engineered the ultimate endurance and strength conditioning programs for athletes who demand more from their training.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#programs">Programs</a></li>
+                        <li><a href="index.html#quiz">Quiz</a></li>
+                        <li><a href="admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sphenis Performance Labs. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Confirmation Modal Overlay -->
+    <div class="modal-overlay" id="confirmation-modal">
+        <div class="modal-card">
+            <div class="modal-icon"><i data-lucide="check-circle-2"></i></div>
+            <h3>ENROLLMENT SUCCESSFUL</h3>
+            <p>Welcome to Sphenis Strength & Muscle. Your transaction was processed successfully. Please check your inbox for instructions to upload your baseline 1RM videos and customize your coaching program macros.</p>
+            <a href="index.html" class="btn btn-primary" style="display: block; text-decoration: none;">Return Home</a>
+        </div>
+    </div>
+
+    <!-- Member Login Modal Overlay -->
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal-card">
+            <div class="modal-icon"><i data-lucide="lock"></i></div>
+            <h3>MEMBER LOGIN</h3>
+            <p>Sign in to access performance diagnostics, configure plan add-ons, and enroll in coaching.</p>
+            <form id="login-form" class="checkout-form">
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" placeholder="alex@performance.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Sign In</button>
+                <button type="button" class="btn btn-secondary close-modal-btn" style="width: 100%; margin-top: 0.5rem; margin-left: 0;">Cancel</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating Contact Panel -->
+    <div class="floating-contact">
+        <a href="tel:+1234567890" class="floating-btn btn-call" aria-label="Call Us">
+            <i data-lucide="phone"></i>
+        </a>
+        <a href="https://wa.me/1234567890" target="_blank" class="floating-btn btn-whatsapp" aria-label="Chat on WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.458L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.97-1.861-1.867-4.333-2.897-6.974-2.898-5.444 0-9.87 4.37-9.874 9.8.001 1.95.507 3.856 1.47 5.56l-.965 3.525 3.606-.948zm10.233-6.88c-.287-.144-1.7-.84-1.967-.938-.267-.097-.461-.144-.656.144-.195.288-.755.952-.924 1.14-.17.19-.338.21-.625.067-.287-.144-1.21-.447-2.306-1.428-.853-.76-1.428-1.7-1.595-1.986-.168-.287-.018-.441.125-.583.13-.127.287-.336.43-.504.143-.168.19-.288.286-.48.096-.19.048-.36-.024-.503-.072-.143-.656-1.58-.9-2.17-.236-.575-.478-.497-.656-.506-.17-.008-.364-.01-.559-.01-.195 0-.514.073-.78.36-.268.288-1.021 1.001-1.021 2.441 0 1.44 1.047 2.832 1.193 3.023.145.19 2.062 3.149 4.996 4.417.697.302 1.24.482 1.66.617.7.223 1.338.192 1.843.116.562-.085 1.7-.696 1.942-1.37.243-.675.243-1.25.17-1.37-.074-.116-.268-.19-.555-.333z"/></svg>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+    <script src="program.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

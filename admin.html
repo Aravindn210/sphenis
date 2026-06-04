@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sphenis Administration Portal | System Console</title>
+    <meta name="description" content="Centralized admin dashboard to manage all registered users, profile details, credentials, and coaching enrollments.">
+    
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="program.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* Admin Page Specific Styling */
+        .admin-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 120px 5% 60px;
+        }
+
+        .admin-header-section {
+            margin-bottom: 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        @media (max-width: 640px) {
+            .admin-header-section {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+        }
+
+        .admin-title {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+
+        .admin-subtitle {
+            font-size: 0.95rem;
+            color: var(--text-dim);
+        }
+
+        /* Stats Cards Row */
+        .admin-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .admin-stats-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .admin-stat-card {
+            background: var(--bg-charcoal);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .admin-stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 3px;
+            height: 100%;
+            background: var(--accent);
+        }
+
+        .admin-stat-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 12px;
+            background: rgba(118, 159, 99, 0.1);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .admin-stat-icon i, .admin-stat-icon svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .admin-stat-info h3 {
+            font-size: 0.78rem;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 4px;
+            font-weight: 800;
+        }
+
+        .admin-stat-value {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--text-white);
+            line-height: 1.1;
+        }
+
+        /* Enrollees Table Layout */
+        .admin-card-table {
+            background: var(--bg-charcoal);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 2rem;
+            overflow-x: auto;
+        }
+
+        .admin-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            min-width: 800px;
+        }
+
+        .admin-table th {
+            font-family: var(--font-heading);
+            font-size: 0.72rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--text-dim);
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .admin-table td {
+            padding: 18px 16px;
+            border-bottom: 1px dashed rgba(255,255,255,0.05);
+            font-size: 0.88rem;
+            color: var(--text-white);
+            vertical-align: middle;
+        }
+
+        .admin-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .admin-user-cell {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .admin-user-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+        }
+
+        .admin-user-details h4 {
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 2px;
+        }
+
+        .admin-user-details p {
+            font-size: 0.75rem;
+            color: var(--text-dim);
+        }
+
+        .admin-program-badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+        }
+
+        .admin-program-badge.elite {
+            border-color: #E5C158;
+            color: #E5C158;
+            background: rgba(229,193,88,0.05);
+        }
+
+        .admin-program-badge.standard {
+            border-color: var(--accent);
+            color: var(--accent);
+            background: rgba(118, 159, 99, 0.05);
+        }
+
+        .admin-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .admin-btn {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 6px;
+            width: 34px;
+            height: 34px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-white);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .admin-btn:hover {
+            background: var(--accent);
+            color: var(--bg-dark);
+            border-color: var(--accent);
+            box-shadow: 0 0 10px var(--accent-glow);
+        }
+
+        .admin-btn.btn-delete:hover {
+            background: #ff4d4d;
+            border-color: #ff4d4d;
+            box-shadow: 0 0 10px rgba(255,77,77,0.3);
+            color: var(--text-white);
+        }
+
+        .admin-btn i, .admin-btn svg {
+            width: 15px;
+            height: 15px;
+        }
+
+        /* Search input */
+        .admin-search-wrapper {
+            position: relative;
+        }
+
+        .admin-search-input {
+            background: var(--bg-charcoal);
+            border: 1px solid var(--glass-border);
+            border-radius: 8px;
+            padding: 10px 16px 10px 40px;
+            color: var(--text-white);
+            font-family: var(--font-body);
+            font-size: 0.88rem;
+            outline: none;
+            width: 250px;
+            transition: var(--transition);
+        }
+
+        .admin-search-input:focus {
+            border-color: var(--accent);
+            width: 300px;
+        }
+
+        .admin-search-wrapper i, .admin-search-wrapper svg {
+            position: absolute;
+            left: 14px;
+            top: 12px;
+            width: 16px;
+            height: 16px;
+            color: var(--text-dim);
+        }
+
+        /* Edit User Modal Specifics */
+        .admin-modal-form input, .admin-modal-form select {
+            background: var(--bg-dark);
+            border: 1px solid var(--glass-border);
+            border-radius: 6px;
+            padding: 12px;
+            color: var(--text-white);
+            font-family: var(--font-body);
+            font-size: 0.88rem;
+            outline: none;
+            transition: var(--transition);
+            width: 100%;
+        }
+
+        .admin-modal-form input:focus, .admin-modal-form select:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 10px var(--accent-glow);
+        }
+
+        .admin-modal-form label {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--text-dim);
+            margin-bottom: 6px;
+            display: inline-block;
+        }
+
+        /* Toast notifications */
+        .toast-notification {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--bg-charcoal);
+            border: 1px solid var(--accent);
+            border-radius: 10px;
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            z-index: 100000;
+            box-shadow: 0 10px 30px var(--accent-glow);
+            transform: translateY(100px);
+            opacity: 0;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .toast-notification.active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .toast-icon {
+            color: var(--accent);
+        }
+
+        .toast-text {
+            font-size: 0.88rem;
+            font-weight: 700;
+        }
+
+        /* Responsive Form Rows for Admin Modal */
+        .dash-form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 12px;
+        }
+
+        @media (max-width: 600px) {
+            .dash-form-row {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+            .modal-card {
+                padding: 2rem 1.5rem !important;
+            }
+        }
+    </style>
+</head>
+<body class="dark-mode">
+    <div class="cursor-glow"></div>
+    
+    <!-- Header/Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/logo/SPHENIS%20LOGO%202026-06.png" alt="Sphenis Logo" class="main-logo">
+            </a>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html#programs">Programs</a></li>
+                <li><a href="index.html#quiz">Quiz</a></li>
+                <li><a href="index.html#pricing">Pricing</a></li>
+            </ul>
+        </nav>
+        <div class="nav-cta" id="auth-nav-container">
+            <button class="btn btn-outline" id="login-nav-btn">Log In</button>
+        </div>
+        <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+            <i data-lucide="menu"></i>
+        </button>
+    </header>
+
+    <main>
+        <div class="admin-container">
+            
+            <!-- Header Section -->
+            <div class="admin-header-section">
+                <div>
+                    <h2 class="admin-title">SYSTEM <span class="accent-text">CONSOLE</span></h2>
+                    <p class="admin-subtitle">Manage system user profiles, active credentials, and program metrics.</p>
+                </div>
+                
+                <div class="admin-search-wrapper">
+                    <i data-lucide="search"></i>
+                    <input type="text" id="admin-search" class="admin-search-input" placeholder="Search by name or email...">
+                </div>
+            </div>
+
+            <!-- Stats grid -->
+            <div class="admin-stats-grid">
+                <!-- Stat 1 -->
+                <div class="admin-stat-card">
+                    <div class="admin-stat-icon"><i data-lucide="users"></i></div>
+                    <div class="admin-stat-info">
+                        <h3>Total Registered</h3>
+                        <div class="admin-stat-value" id="stat-total-users">0</div>
+                    </div>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="admin-stat-card">
+                    <div class="admin-stat-icon"><i data-lucide="award"></i></div>
+                    <div class="admin-stat-info">
+                        <h3>Enrolled Programs</h3>
+                        <div class="admin-stat-value" id="stat-enrolled-plans">0</div>
+                    </div>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="admin-stat-card" style="border-color: #E5C158;">
+                    <div class="admin-stat-icon" style="background: rgba(229,193,88,0.1); color: #E5C158;"><i data-lucide="dollar-sign"></i></div>
+                    <div class="admin-stat-info">
+                        <h3>Monthly Revenue</h3>
+                        <div class="admin-stat-value" id="stat-monthly-revenue" style="color: #E5C158;">$0</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table of users -->
+            <div class="admin-card-table">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>User Profile</th>
+                            <th>Enrolled Program</th>
+                            <th>Add-on Customizations</th>
+                            <th>Goal / Parameters</th>
+                            <th>Training Level</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-users-tbody">
+                        <!-- Loaded dynamically via JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="assets/logo/SPHENIS%20LOGO%202026-01.png" alt="Sphenis" class="footer-logo">
+                <p class="footer-desc">Master your environment with the stamina of a champion. Sphenis Performance Labs engineered the ultimate endurance and strength conditioning programs for athletes who demand more from their training.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#programs">Programs</a></li>
+                        <li><a href="index.html#quiz">Quiz</a></li>
+                        <li><a href="admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sphenis Performance Labs. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Edit User Modal Overlay -->
+    <div class="modal-overlay" id="edit-user-modal">
+        <div class="modal-card" style="max-width: 600px; text-align: left;">
+            <div class="modal-icon" style="margin: 0 0 1rem;"><i data-lucide="sliders"></i></div>
+            <h3 style="font-family: var(--font-heading); font-size: 1.25rem; margin-bottom: 0.5rem; letter-spacing: 1px;">EDIT PROFILE</h3>
+            <p style="color: var(--text-dim); font-size: 0.85rem; margin-bottom: 1.5rem;">Modify the enrollee's credentials, physiological target metrics, and active conditioning plan.</p>
+            
+            <form id="admin-user-edit-form" class="admin-modal-form dash-form">
+                <input type="hidden" id="edit-original-email">
+                
+                <div class="dash-form-row">
+                    <div class="form-group">
+                        <label for="edit-fullname">Full Name</label>
+                        <input type="text" id="edit-fullname" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-username">Username</label>
+                        <input type="text" id="edit-username" required>
+                    </div>
+                </div>
+
+                <div class="dash-form-row">
+                    <div class="form-group">
+                        <label for="edit-email">Email Address</label>
+                        <input type="email" id="edit-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-password">Password</label>
+                        <input type="text" id="edit-password" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-program">Enrolled Program</label>
+                    <select id="edit-program" required>
+                        <option value="Basic Program">Basic Program</option>
+                        <option value="Fitness & Fatloss">Fitness & Fatloss</option>
+                        <option value="Strength & Muscle">Strength & Muscle</option>
+                        <option value="Performance & Endurance">Performance & Endurance</option>
+                        <option value="Family Fitness">Family Fitness</option>
+                        <option value="Elite Coaching">Elite Coaching</option>
+                    </select>
+                </div>
+
+                <div class="dash-form-row">
+                    <div class="form-group">
+                        <label for="edit-goal">Primary Goal</label>
+                        <select id="edit-goal" required>
+                            <option value="Fat loss">Fat loss</option>
+                            <option value="Muscle gain">Muscle gain</option>
+                            <option value="Strength improvement">Strength improvement</option>
+                            <option value="General fitness / health">General fitness / health</option>
+                            <option value="Rehab / injury recovery">Rehab / injury recovery</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-level">Training Level</label>
+                        <select id="edit-level" required>
+                            <option value="Beginner">Beginner</option>
+                            <option value="Intermediate">Intermediate</option>
+                            <option value="Advanced">Advanced</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="dash-form-row">
+                    <div class="form-group">
+                        <label for="edit-weight">Weight (kg)</label>
+                        <input type="number" id="edit-weight" min="30" max="300" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-height">Height (cm)</label>
+                        <input type="number" id="edit-height" min="100" max="250" required>
+                    </div>
+                </div>
+
+                <div class="modal-actions" style="margin-top: 1.5rem; justify-content: flex-end;">
+                    <button type="button" class="btn btn-secondary close-modal-btn" style="margin: 0;">Cancel</button>
+                    <button type="submit" class="btn btn-primary" style="margin: 0; background: var(--accent); color: var(--bg-dark);">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-notification" id="admin-toast">
+        <div class="toast-icon"><i data-lucide="check-circle-2"></i></div>
+        <div class="toast-text" id="admin-toast-text">User profile updated!</div>
+    </div>
+
+    <!-- Member Login Modal (for navbar compatibility) -->
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal-card">
+            <div class="modal-icon"><i data-lucide="lock"></i></div>
+            <h3>MEMBER LOGIN</h3>
+            <p>Sign in to access performance diagnostics, configure plan add-ons, and enroll in coaching.</p>
+            <form id="login-form" class="checkout-form">
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" placeholder="alex@performance.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Sign In</button>
+                <button type="button" class="btn btn-secondary close-modal-btn" style="width: 100%; margin-top: 0.5rem; margin-left: 0;">Cancel</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+    <script src="admin.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
