@@ -123,6 +123,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 addonsHtml = user.addons.map(a => `<span class="badge" style="font-size: 0.65rem; padding: 2px 6px; margin: 2px; text-transform: none; background: rgba(255,255,255,0.05); color: var(--text-white); border: 1px solid var(--glass-border);">${a.name} (+$${a.price})</span>`).join(' ');
             }
 
+            // Format Family Members (if applicable)
+            let familyHtml = '';
+            if (user.program === 'Family Fitness' && user.familyMembers && user.familyMembers.length > 0) {
+                familyHtml = `<div style="font-size: 0.7rem; color: var(--accent); margin-top: 5px;">Family Members (${user.familyMembers.length}): ` + 
+                             user.familyMembers.map(m => `<span style="color: var(--text-white); font-weight: 600;">${m.name} (${m.ageGroup})</span>`).join(', ') + 
+                             `</div>`;
+            }
+
             // Badging for Elite vs standard programs
             const badgeClass = user.program && user.program.includes('Elite') ? 'admin-program-badge elite' : 'admin-program-badge standard';
 
@@ -133,6 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         <div class="admin-user-details">
                             <h4>${user.fullname || 'Anonymous'}</h4>
                             <p>${user.email}</p>
+                            ${familyHtml}
                         </div>
                     </div>
                 </td>

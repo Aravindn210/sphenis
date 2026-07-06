@@ -804,3 +804,144 @@
         grid-template-columns: 1fr;
     }
 }
+
+/* Overview Categories List (Accordion) */
+.overview-categories-list {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.overview-cat-item {
+    border-bottom: 1px solid var(--glass-border);
+    padding-bottom: 1rem;
+    transition: var(--transition);
+}
+
+.overview-cat-item:last-child {
+    border-bottom: none;
+}
+
+.overview-cat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 5px 0;
+}
+
+.overview-cat-header h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+    color: var(--accent);
+    transition: var(--transition);
+}
+
+.overview-cat-header:hover h3 {
+    color: var(--text-white);
+}
+
+.overview-cat-trigger {
+    background: transparent;
+    border: none;
+    color: var(--text-dim);
+    cursor: pointer;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.overview-cat-trigger i, .overview-cat-trigger svg {
+    width: 20px;
+    height: 20px;
+    transition: transform 0.3s ease;
+}
+
+.overview-cat-item.active .overview-cat-trigger i,
+.overview-cat-item.active .overview-cat-trigger svg {
+    transform: rotate(180deg);
+    color: var(--accent);
+}
+
+.overview-cat-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out, margin-top 0.3s ease-out;
+}
+
+.overview-cat-item.active .overview-cat-content {
+    max-height: 150px;
+    margin-top: 0.8rem;
+}
+
+.overview-cat-content p {
+    font-size: 0.9rem;
+    color: var(--text-dim);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Coming Soon Add-ons */
+.addon-checkbox-card.coming-soon {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.addon-checkbox-card.coming-soon input {
+    pointer-events: none;
+}
+
+.addon-checkbox-card.coming-soon .addon-circle {
+    display: none;
+}
+
+.addon-coming-soon-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    background: var(--text-dim);
+    color: var(--bg-dark);
+    font-size: 0.65rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 2px;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+/* Family Member Inputs */
+.family-members-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-bottom: 1.2rem;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--glass-border);
+    border-radius: 8px;
+}
+
+.family-member-row {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 8px;
+}
+
+.family-member-row div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.family-member-row label {
+    font-size: 0.65rem;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    font-weight: 800;
+}

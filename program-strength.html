@@ -71,49 +71,89 @@
                         <p class="detail-text">
                             By focusing on mechanical tension, volume progression, and proper execution, we help you break plateaus safely. Your heavy lifts will be evaluated by coaching staff through form video feedback.
                         </p>
+
+                        <!-- Interactive Sub-sections with Expand Arrows (from Sketch) -->
+                        <div class="overview-categories-list">
+                            <!-- Category 1 -->
+                            <div class="overview-cat-item">
+                                <div class="overview-cat-header">
+                                    <h3>Muscle Building</h3>
+                                    <button class="overview-cat-trigger" aria-label="Toggle details">
+                                        <i data-lucide="chevron-down"></i>
+                                    </button>
+                                </div>
+                                <div class="overview-cat-content">
+                                    <p>Hypertrophy-focused training templates designed to stimulate protein synthesis, recruit maximum muscle fibers, and pack on dense lean muscle tissue safely.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Category 2 -->
+                            <div class="overview-cat-item">
+                                <div class="overview-cat-header">
+                                    <h3>Weight Gain</h3>
+                                    <button class="overview-cat-trigger" aria-label="Toggle details">
+                                        <i data-lucide="chevron-down"></i>
+                                    </button>
+                                </div>
+                                <div class="overview-cat-content">
+                                    <p>Strategic caloric surplus diets and macro targets engineered to support clean bulk cycles, nitrogen retention, and raw muscular reconstruction.</p>
+                                </div>
+                            </div>
+
+                            <!-- Category 3 -->
+                            <div class="overview-cat-item">
+                                <div class="overview-cat-header">
+                                    <h3>Strength Training</h3>
+                                    <button class="overview-cat-trigger" aria-label="Toggle details">
+                                        <i data-lucide="chevron-down"></i>
+                                    </button>
+                                </div>
+                                <div class="overview-cat-content">
+                                    <p>Progressive overloading on core compound lifts (Squat, Bench, Deadlift) built around optimal recovery and neurological strength adaptations.</p>
+                                </div>
+                            </div>
+                        </div>
                     </section>
 
-                    <!-- Core Pillars -->
+                    <!-- Core Pillars / Programme Deliverables -->
                     <section class="detail-section">
-                        <h2 class="detail-section-title">What is Included</h2>
+                        <h2 class="detail-section-title">Programme Deliverables</h2>
                         <div class="pillars-grid">
-                            
-                            <!-- Pillar 1 -->
-                            <div class="pillar-card">
-                                <div class="pillar-header">
-                                    <div class="pillar-icon"><i data-lucide="shield"></i></div>
-                                    <h4>Overload Lifting Plans</h4>
+                            <!-- Card 1: Muscle Building -->
+                            <div class="program-card">
+                                <div class="card-image-wrapper">
+                                    <img src="assets/muscle.png" alt="Muscle Building">
                                 </div>
-                                <p class="pillar-desc">Custom resistance schedules built on 1RM percentages, mechanical tension, and accessory hypertrophy.</p>
+                                <div class="card-content">
+                                    <h3>Muscle Building</h3>
+                                    <p>Hypertrophy-focused training templates designed to stimulate protein synthesis and pack on lean muscle.</p>
+                                    <span class="learn-more">Read More <i data-lucide="arrow-right"></i></span>
+                                </div>
                             </div>
 
-                            <!-- Pillar 2 -->
-                            <div class="pillar-card">
-                                <div class="pillar-header">
-                                    <div class="pillar-icon"><i data-lucide="beef"></i></div>
-                                    <h4>Hypercaloric Diet Matrix</h4>
+                            <!-- Card 2: Weight Gain -->
+                            <div class="program-card">
+                                <div class="card-image-wrapper">
+                                    <img src="assets/weight_gain.png" alt="Weight Gain">
                                 </div>
-                                <p class="pillar-desc">Meal structures engineered to support cellular muscle synthesis and positive nitrogen balances.</p>
+                                <div class="card-content">
+                                    <h3>Weight Gain</h3>
+                                    <p>Strategic hypercaloric meal structures engineered to support cellular muscle synthesis and positive balances.</p>
+                                    <span class="learn-more">Read More <i data-lucide="arrow-right"></i></span>
+                                </div>
                             </div>
 
-                            <!-- Pillar 3 -->
-                            <div class="pillar-card">
-                                <div class="pillar-header">
-                                    <div class="pillar-icon"><i data-lucide="video"></i></div>
-                                    <h4>Lifting Form Review</h4>
+                            <!-- Card 3: Strength Training -->
+                            <div class="program-card">
+                                <div class="card-image-wrapper">
+                                    <img src="assets/strength.png" alt="Strength Training">
                                 </div>
-                                <p class="pillar-desc">Direct daily feedback. Send video logs of your heaviest sets to coaches for biomechanical reviews.</p>
-                            </div>
-
-                            <!-- Pillar 4 -->
-                            <div class="pillar-card">
-                                <div class="pillar-header">
-                                    <div class="pillar-icon"><i data-lucide="users"></i></div>
-                                    <h4>Weekly Live lifting Clinics</h4>
+                                <div class="card-content">
+                                    <h3>Strength Training</h3>
+                                    <p>Progressive overloading on compound lifts designed to maximize absolute power and neural adaptations.</p>
+                                    <span class="learn-more">Read More <i data-lucide="arrow-right"></i></span>
                                 </div>
-                                <p class="pillar-desc">Live virtual interactive lifting clinics to tune your deadlift, bench, and squat biomechanics.</p>
                             </div>
-
                         </div>
                     </section>
 
@@ -257,11 +297,11 @@
                         <h2 class="detail-section-title">Add-on Upgrades</h2>
                         <div class="addon-selection-list">
                             <!-- Add-on 1 -->
-                            <label class="addon-checkbox-card">
-                                <input type="checkbox" name="addons" value="nutritionist" data-price="39">
+                            <label class="addon-checkbox-card coming-soon">
+                                <input type="checkbox" name="addons" value="nutritionist" data-price="39" disabled>
                                 <div class="addon-card-inner">
                                     <div class="addon-card-info">
-                                        <h4>Nutritionist Consultation</h4>
+                                        <h4>Nutritionist Consultation <span class="addon-coming-soon-badge">Coming Soon</span></h4>
                                         <p>Virtual 1-on-1 consultations to align protein structures, supplement timing, and surplus ratios.</p>
                                     </div>
                                     <div class="addon-card-right">
@@ -272,11 +312,11 @@
                             </label>
 
                             <!-- Add-on 2 -->
-                            <label class="addon-checkbox-card">
-                                <input type="checkbox" name="addons" value="physio" data-price="29">
+                            <label class="addon-checkbox-card coming-soon">
+                                <input type="checkbox" name="addons" value="physio" data-price="29" disabled>
                                 <div class="addon-card-inner">
                                     <div class="addon-card-info">
-                                        <h4>Physiotherapist Support</h4>
+                                        <h4>Physiotherapist Support <span class="addon-coming-soon-badge">Coming Soon</span></h4>
                                         <p>Corrective joint plans to protect your shoulders, knees, and spine during heavy loads.</p>
                                     </div>
                                     <div class="addon-card-right">
@@ -287,11 +327,11 @@
                             </label>
 
                             <!-- Add-on 3 -->
-                            <label class="addon-checkbox-card">
-                                <input type="checkbox" name="addons" value="mobility" data-price="15">
+                            <label class="addon-checkbox-card coming-soon">
+                                <input type="checkbox" name="addons" value="mobility" data-price="15" disabled>
                                 <div class="addon-card-inner">
                                     <div class="addon-card-info">
-                                        <h4>Mobility & Flexibility Program</h4>
+                                        <h4>Mobility & Flexibility Program <span class="addon-coming-soon-badge">Coming Soon</span></h4>
                                         <p>Custom daily stretches to improve squat depth, overhead reach, and thoracic rotation.</p>
                                     </div>
                                     <div class="addon-card-right">
@@ -302,11 +342,11 @@
                             </label>
 
                             <!-- Add-on 4 -->
-                            <label class="addon-checkbox-card">
-                                <input type="checkbox" name="addons" value="sleep" data-price="15">
+                            <label class="addon-checkbox-card coming-soon">
+                                <input type="checkbox" name="addons" value="sleep" data-price="15" disabled>
                                 <div class="addon-card-inner">
                                     <div class="addon-card-info">
-                                        <h4>Sleep & Recovery Optimisation Guide</h4>
+                                        <h4>Sleep & Recovery Optimisation Guide <span class="addon-coming-soon-badge">Coming Soon</span></h4>
                                         <p>Establishing sleep cycles and cold contrast templates to maximize testosterone and growth hormone output.</p>
                                     </div>
                                     <div class="addon-card-right">

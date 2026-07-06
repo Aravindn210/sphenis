@@ -331,6 +331,20 @@
                             </ul>
                             
                             <form id="standard-checkout-form" class="checkout-form">
+                                <!-- Family Member Options (Custom) -->
+                                <div class="form-group">
+                                    <label for="family-size">Number of Members (Max 5)</label>
+                                    <select id="family-size" required>
+                                        <option value="2">2 Members</option>
+                                        <option value="3">3 Members</option>
+                                        <option value="4">4 Members</option>
+                                        <option value="5">5 Members</option>
+                                    </select>
+                                </div>
+                                <div id="family-members-inputs" class="family-members-inputs">
+                                    <!-- Dynamic fields will be added by program.js -->
+                                </div>
+
                                 <div class="form-group">
                                     <label for="card-name">Cardholder Name</label>
                                     <input type="text" id="card-name" placeholder="John Doe" required>

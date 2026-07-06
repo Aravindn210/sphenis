@@ -283,6 +283,28 @@ document.addEventListener('DOMContentLoaded', () => {
                 };
                 users.push(activeUser);
             }
+
+            // Capture family members if it's the Family Plan
+            if (programName === 'Family Fitness') {
+                const familySizeSelect = document.getElementById('family-size');
+                if (familySizeSelect) {
+                    const count = parseInt(familySizeSelect.value) || 2;
+                    const members = [];
+                    for (let i = 1; i <= count; i++) {
+                        const nameEl = document.getElementById(`member-name-${i}`);
+                        const ageEl = document.getElementById(`member-age-${i}`);
+                        if (nameEl && ageEl) {
+                            members.push({
+                                name: nameEl.value,
+                                ageGroup: ageEl.value
+                            });
+                        }
+                    }
+                    activeUser.familyMembers = members;
+                    localStorage.setItem('sphenis_family_members', JSON.stringify(members));
+                }
+            }
+
             localStorage.setItem('sphenis_users_list', JSON.stringify(users));
 
             localStorage.setItem('sphenis_enrolled_program', programName);
@@ -327,4 +349,57 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+
+    // --- Overview Categories Accordion (from sketch) ---
+    const overviewCatHeaders = document.querySelectorAll('.overview-cat-header');
+    overviewCatHeaders.forEach(header => {
+        header.addEventListener('click', () => {
+            const item = header.parentElement;
+            const isActive = item.classList.contains('active');
+            
+            // Close all items
+            document.querySelectorAll('.overview-cat-item').forEach(i => {
+                i.classList.remove('active');
+            });
+            
+            // If it wasn't active, open it
+            if (!isActive) {
+                item.classList.add('active');
+            }
+        });
+    });
+
+    // --- Dynamic Family Members Inputs ---
+    const familySizeSelect = document.getElementById('family-size');
+    const familyMembersContainer = document.getElementById('family-members-inputs');
+
+    if (familySizeSelect && familyMembersContainer) {
+        const updateFamilyInputs = () => {
+            const count = parseInt(familySizeSelect.value) || 2;
+            familyMembersContainer.innerHTML = '';
+            
+            for (let i = 1; i <= count; i++) {
+                const row = document.createElement('div');
+                row.className = 'family-member-row';
+                row.innerHTML = `
+                    <div>
+                        <label for="member-name-${i}">Member ${i} Name</label>
+                        <input type="text" id="member-name-${i}" placeholder="Name" required>
+                    </div>
+                    <div>
+                        <label for="member-age-${i}">Age Group</label>
+                        <select id="member-age-${i}" required>
+                            <option value="adult">Adult</option>
+                            <option value="teen">Teen</option>
+                            <option value="kid">Kid</option>
+                        </select>
+                    </div>
+                `;
+                familyMembersContainer.appendChild(row);
+            }
+        };
+
+        familySizeSelect.addEventListener('change', updateFamilyInputs);
+        updateFamilyInputs(); // initial call
+    }
 });
