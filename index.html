@@ -1,22 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sphenis | Evolve Your Performance</title>
-    <meta name="description" content="Elite Athleticism meets Modern Tech. Sphenis offers personalized fitness programs for those who demand more from their performance.">
-    
+    <meta name="description"
+        content="Elite Athleticism meets Modern Tech. Sphenis offers personalized fitness programs for those who demand more from their performance.">
+
     <!-- Typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="program.css">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Syncopate:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/program.css">
+
     <!-- Lucide Icons for better visual quiz -->
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
+
 <body class="dark-mode loading">
     <!-- Sleek Simple Preloader -->
     <div id="preloader">
@@ -24,16 +29,16 @@
         <div class="preloader-shutter shutter-bottom"></div>
         <div class="preloader-wrap">
             <div class="preloader-center">
-                <img src="assets/logo/SPHENIS%20LOGO%202026-03.png" alt="Sphenis Logo" class="preloader-logo">
+                <img src="assets/logo/sphenis-logo-preloader.png" alt="Sphenis Logo" class="preloader-logo">
             </div>
         </div>
     </div>
 
     <div class="cursor-glow"></div>
-    
+
     <header class="navbar">
         <div class="logo">
-            <img src="assets/logo/SPHENIS%20LOGO%202026-06.png" alt="Sphenis Logo" class="main-logo">
+            <img src="assets/logo/sphenis-logo-navbar.png" alt="Sphenis Logo" class="main-logo">
         </div>
         <nav class="nav-menu">
             <ul>
@@ -57,10 +62,13 @@
             <div class="hero-content">
                 <span class="badge">Performance Redefined</span>
                 <h1 class="hero-title">EVOLVE YOUR <br><span class="accent-text">PERFORMANCE</span></h1>
-                <p class="hero-subtitle">Master your environment with the stamina of a champion. Data-driven training for the relentless.</p>
+                <p class="hero-subtitle">Master your environment with the stamina of a champion. Data-driven training
+                    for the relentless.</p>
                 <div class="hero-actions">
                     <button class="btn btn-primary" onclick="scrollToQuiz()">GET STARTED</button>
-                    <button class="btn btn-secondary" onclick="document.querySelector('#programs').scrollIntoView({ behavior: 'smooth' })">VIEW PROGRAMS</button>
+                    <button class="btn btn-secondary"
+                        onclick="document.querySelector('#programs').scrollIntoView({ behavior: 'smooth' })">VIEW
+                        PROGRAMS</button>
                 </div>
             </div>
             <div class="hero-scroll-indicator">
@@ -75,12 +83,12 @@
                 <h2 class="section-title">CHOOSE YOUR <span class="accent-text">EVOLUTION</span></h2>
                 <p class="section-subtitle">Precision-engineered programs designed for every stage of your journey.</p>
             </div>
-            
+
             <div class="program-grid">
                 <!-- Basic -->
-                <a href="program-basic.html" class="program-card basic-card">
+                <a href="pages/programs/basic.html" class="program-card basic-card">
                     <div class="card-image-wrapper">
-                        <img src="program_basic.png" alt="Basic Program">
+                        <img src="assets/images/programs/basic.png" alt="Basic Program">
                     </div>
                     <div class="card-content">
                         <h3>BASIC</h3>
@@ -90,9 +98,9 @@
                 </a>
 
                 <!-- Elite (Upsell) -->
-                <a href="program-elite.html" class="program-card elite-card">
+                <a href="pages/programs/elite.html" class="program-card elite-card">
                     <div class="card-image-wrapper">
-                        <img src="program_elite_1778701408629.png" alt="Elite Program">
+                        <img src="assets/images/programs/elite.png" alt="Elite Program">
                         <div class="premium-badge">PREMIUM</div>
                     </div>
                     <div class="card-content">
@@ -103,9 +111,9 @@
                 </a>
 
                 <!-- Family Fitness -->
-                <a href="program-family.html" class="program-card">
+                <a href="pages/programs/family.html" class="program-card">
                     <div class="card-image-wrapper">
-                        <img src="program_family.png" alt="Family Fitness">
+                        <img src="assets/images/programs/family.png" alt="Family Fitness">
                     </div>
                     <div class="card-content">
                         <h3>FAMILY FITNESS</h3>
@@ -115,9 +123,9 @@
                 </a>
 
                 <!-- Strength & Muscle -->
-                <a href="program-strength.html" class="program-card">
+                <a href="pages/programs/strength.html" class="program-card">
                     <div class="card-image-wrapper">
-                        <img src="program_strength_1778701463579.png" alt="Strength & Muscle">
+                        <img src="assets/images/programs/strength.png" alt="Strength & Muscle">
                     </div>
                     <div class="card-content">
                         <h3>STRENGTH & MUSCLE</h3>
@@ -127,9 +135,9 @@
                 </a>
 
                 <!-- Fitness & Fatloss -->
-                <a href="program-fatloss.html" class="program-card">
+                <a href="pages/programs/fatloss.html" class="program-card">
                     <div class="card-image-wrapper">
-                        <img src="program_fatloss.png" alt="Fitness & Fatloss">
+                        <img src="assets/images/programs/fatloss.png" alt="Fitness & Fatloss">
                     </div>
                     <div class="card-content">
                         <h3>FITNESS & FATLOSS</h3>
@@ -139,9 +147,9 @@
                 </a>
 
                 <!-- Performance & Endurance -->
-                <a href="program-performance.html" class="program-card">
+                <a href="pages/programs/performance.html" class="program-card">
                     <div class="card-image-wrapper">
-                        <img src="hero_athlete_1778701090959.png" alt="Performance & Endurance">
+                        <img src="assets/images/hero-athlete.png" alt="Performance & Endurance">
                     </div>
                     <div class="card-content">
                         <h3>PERFORMANCE & ENDURANCE</h3>
@@ -167,12 +175,12 @@
                         <div class="step" data-step="5">05 Feel</div>
                     </div>
                 </div>
-                
+
                 <div class="quiz-form-wrapper">
                     <div class="progress-bar">
                         <div class="progress-fill" style="width: 20%"></div>
                     </div>
-                    
+
                     <form id="onboarding-quiz">
                         <!-- Step 1: Goal -->
                         <div class="quiz-step-content active" id="step-1">
@@ -208,7 +216,8 @@
                                 </label>
                                 <label class="option-card" style="grid-column: span 2;">
                                     <input type="radio" name="goal" value="rehab">
-                                    <div class="option-inner" style="display: flex; align-items: center; justify-content: center; gap: 15px; padding: 20px;">
+                                    <div class="option-inner"
+                                        style="display: flex; align-items: center; justify-content: center; gap: 15px; padding: 20px;">
                                         <i data-lucide="activity" style="margin-bottom: 0;"></i>
                                         <span style="font-size: 0.95rem;">Rehab / Injury Recovery</span>
                                     </div>
@@ -343,7 +352,8 @@
                         </div>
 
                         <div class="quiz-nav">
-                            <button type="button" class="btn btn-text" id="prev-btn" style="display: none;">Back</button>
+                            <button type="button" class="btn btn-text" id="prev-btn"
+                                style="display: none;">Back</button>
                             <button type="button" class="btn btn-primary" id="next-btn">Continue</button>
                         </div>
                     </form>
@@ -356,7 +366,7 @@
             <div class="section-header">
                 <h2 class="section-title">PLAN <span class="accent-text">COMPARISON</span></h2>
             </div>
-            
+
             <div class="pricing-container">
                 <div class="pricing-table-wrapper">
                     <table class="pricing-table">
@@ -399,44 +409,69 @@
 
                 <div class="add-on-sidebar">
                     <h3>PREMIUM ADD-ONS</h3>
-                    <div class="add-on-module">
-                        <div class="add-on-icon"><i data-lucide="activity"></i></div>
-                        <div class="add-on-info">
-                            <h4>Physiotherapist Support</h4>
-                            <p>Direct access to injury prevention experts.</p>
-                            <span class="price">+$29/mo</span>
+                        <div class="add-on-module coming-soon">
+                            <div class="add-on-icon"><i data-lucide="activity"></i></div>
+                            <div class="add-on-info">
+                                <h4>Physiotherapist Support <span class="addon-coming-soon-badge">Coming Soon</span>
+                                </h4>
+                                <p>Direct access to injury prevention experts.</p>
+                                <span class="price">+$29/mo</span>
+                            </div>
+                        </div>
+                            <div class="add-on-module coming-soon">
+                                <div class="add-on-icon"><i data-lucide="heart-pulse"></i></div>
+                                <div class="add-on-info">
+                                    <h4>Recovery Optimization <span class="addon-coming-soon-badge">Coming Soon</span>
+                                    </h4>
+                                    <p>Advanced sleep and recovery tracking guides.</p>
+                                    <span class="price">+$15/mo</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
-                    <div class="add-on-module">
-                        <div class="add-on-icon"><i data-lucide="heart-pulse"></i></div>
-                        <div class="add-on-info">
-                            <h4>Recovery Optimization</h4>
-                            <p>Advanced sleep and recovery tracking guides.</p>
-                            <span class="price">+$15/mo</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
         </section>
     </main>
 
     <footer class="site-footer">
         <div class="footer-content">
             <div class="footer-brand">
-                <img src="assets/logo/SPHENIS%20LOGO%202026-01.png" alt="Sphenis" class="footer-logo">
-                <p class="footer-desc">Master your environment with the stamina of a champion. Sphenis Performance Labs engineered the ultimate endurance and strength conditioning programs for athletes who demand more from their training. Elevate your potential.</p>
+                <img src="assets/logo/sphenis-logo-footer.png" alt="Sphenis" class="footer-logo">
+                <p class="footer-desc">Master your environment with the stamina of a champion. Sphenis Performance Labs
+                    engineered the ultimate endurance and strength conditioning programs for athletes who demand more
+                    from their training. Elevate your potential.</p>
                 <div class="footer-social">
                     <a href="#" aria-label="Instagram">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-svg"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide-svg">
+                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                        </svg>
                     </a>
                     <a href="#" aria-label="Facebook">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-svg"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide-svg">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
                     </a>
                     <a href="#" aria-label="Twitter">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-svg"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide-svg">
+                            <path
+                                d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+                        </svg>
                     </a>
                     <a href="#" aria-label="Youtube">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-svg"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide-svg">
+                            <path
+                                d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" />
+                            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" />
+                        </svg>
                     </a>
                 </div>
             </div>
@@ -457,15 +492,16 @@
                     <ul>
                         <li><a href="#">About</a></li>
                         <li><a href="#">Careers</a></li>
-                        <li><a href="admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a></li>
+                        <li><a href="pages/admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a>
+                        </li>
                     </ul>
                 </div>
                 <div class="link-group">
                     <h4>Programs</h4>
                     <ul>
-                        <li><a href="program-elite.html">Elite</a></li>
-                        <li><a href="program-strength.html">Strength</a></li>
-                        <li><a href="program-fatloss.html">Fat Loss</a></li>
+                        <li><a href="pages/programs/elite.html">Elite</a></li>
+                        <li><a href="pages/programs/strength.html">Strength</a></li>
+                        <li><a href="pages/programs/fatloss.html">Fat Loss</a></li>
                     </ul>
                 </div>
             </div>
@@ -480,8 +516,12 @@
         <a href="tel:+1234567890" class="floating-btn btn-call" aria-label="Call Us">
             <i data-lucide="phone"></i>
         </a>
-        <a href="https://wa.me/1234567890" target="_blank" class="floating-btn btn-whatsapp" aria-label="Chat on WhatsApp">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.458L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.97-1.861-1.867-4.333-2.897-6.974-2.898-5.444 0-9.87 4.37-9.874 9.8.001 1.95.507 3.856 1.47 5.56l-.965 3.525 3.606-.948zm10.233-6.88c-.287-.144-1.7-.84-1.967-.938-.267-.097-.461-.144-.656.144-.195.288-.755.952-.924 1.14-.17.19-.338.21-.625.067-.287-.144-1.21-.447-2.306-1.428-.853-.76-1.428-1.7-1.595-1.986-.168-.287-.018-.441.125-.583.13-.127.287-.336.43-.504.143-.168.19-.288.286-.48.096-.19.048-.36-.024-.503-.072-.143-.656-1.58-.9-2.17-.236-.575-.478-.497-.656-.506-.17-.008-.364-.01-.559-.01-.195 0-.514.073-.78.36-.268.288-1.021 1.001-1.021 2.441 0 1.44 1.047 2.832 1.193 3.023.145.19 2.062 3.149 4.996 4.417.697.302 1.24.482 1.66.617.7.223 1.338.192 1.843.116.562-.085 1.7-.696 1.942-1.37.243-.675.243-1.25.17-1.37-.074-.116-.268-.19-.555-.333z"/></svg>
+        <a href="https://wa.me/1234567890" target="_blank" class="floating-btn btn-whatsapp"
+            aria-label="Chat on WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.458L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.97-1.861-1.867-4.333-2.897-6.974-2.898-5.444 0-9.87 4.37-9.874 9.8.001 1.95.507 3.856 1.47 5.56l-.965 3.525 3.606-.948zm10.233-6.88c-.287-.144-1.7-.84-1.967-.938-.267-.097-.461-.144-.656.144-.195.288-.755.952-.924 1.14-.17.19-.338.21-.625.067-.287-.144-1.21-.447-2.306-1.428-.853-.76-1.428-1.7-1.595-1.986-.168-.287-.018-.441.125-.583.13-.127.287-.336.43-.504.143-.168.19-.288.286-.48.096-.19.048-.36-.024-.503-.072-.143-.656-1.58-.9-2.17-.236-.575-.478-.497-.656-.506-.17-.008-.364-.01-.559-.01-.195 0-.514.073-.78.36-.268.288-1.021 1.001-1.021 2.441 0 1.44 1.047 2.832 1.193 3.023.145.19 2.062 3.149 4.996 4.417.697.302 1.24.482 1.66.617.7.223 1.338.192 1.843.116.562-.085 1.7-.696 1.942-1.37.243-.675.243-1.25.17-1.37-.074-.116-.268-.19-.555-.333z" />
+            </svg>
         </a>
     </div>
 
@@ -491,7 +531,8 @@
             <div class="modal-icon"><i data-lucide="award"></i></div>
             <div class="result-badge">YOUR RECOMMENDED PATH</div>
             <h3 class="result-program-title" id="recommendation-title">FITNESS & FATLOSS</h3>
-            <p class="result-desc" id="recommendation-desc">Based on your goals and training level, we have identified your ideal path.</p>
+            <p class="result-desc" id="recommendation-desc">Based on your goals and training level, we have identified
+                your ideal path.</p>
             <div class="modal-actions">
                 <a href="#" class="btn btn-primary" id="recommendation-link">EXPLORE PROGRAM</a>
                 <button class="btn btn-secondary close-modal-btn" type="button">RETAKE QUIZ</button>
@@ -515,14 +556,16 @@
                     <input type="password" id="login-password" placeholder="••••••••" required>
                 </div>
                 <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Sign In</button>
-                <button type="button" class="btn btn-secondary close-modal-btn" style="width: 100%; margin-top: 0.5rem; margin-left: 0;">Cancel</button>
+                <button type="button" class="btn btn-secondary close-modal-btn"
+                    style="width: 100%; margin-top: 0.5rem; margin-left: 0;">Cancel</button>
             </form>
         </div>
     </div>
 
-    <script src="main.js"></script>
+    <script src="js/main.js"></script>
     <script>
         lucide.createIcons();
     </script>
 </body>
+
 </html>

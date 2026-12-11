@@ -11,8 +11,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="program.css">
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="../../css/program.css">
     
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -23,15 +23,15 @@
     <!-- Header/Navbar -->
     <header class="navbar">
         <div class="logo">
-            <a href="index.html">
-                <img src="assets/logo/SPHENIS%20LOGO%202026-06.png" alt="Sphenis Logo" class="main-logo">
+            <a href="../../index.html">
+                <img src="../../assets/logo/sphenis-logo-navbar.png" alt="Sphenis Logo" class="main-logo">
             </a>
         </div>
         <nav class="nav-menu">
             <ul>
-                <li><a href="index.html#programs">Programs</a></li>
-                <li><a href="index.html#quiz">Quiz</a></li>
-                <li><a href="index.html#pricing">Pricing</a></li>
+                <li><a href="../../index.html#programs">Programs</a></li>
+                <li><a href="../../index.html#quiz">Quiz</a></li>
+                <li><a href="../../index.html#pricing">Pricing</a></li>
             </ul>
         </nav>
         <div class="nav-cta" id="auth-nav-container">
@@ -44,12 +44,11 @@
 
     <main>
         <!-- Hero Banner -->
-        <section class="detail-hero" style="background-image: url('program_family.png');">
+        <section class="detail-hero" style="background-image: url('../../assets/images/programs/family.png');">
             <div class="detail-hero-content">
-                <a href="index.html#programs" class="back-link">
+                <a href="../../index.html#programs" class="back-link">
                     <i data-lucide="arrow-left"></i> Back to Programs
                 </a>
-                <span class="badge">Household Health</span>
                 <h1 class="detail-title">FAMILY FITNESS <br><span class="accent-text">PLAN</span></h1>
                 <p class="detail-subtitle">Build Together. Evolve as One.</p>
             </div>
@@ -117,131 +116,16 @@
                         </div>
                     </section>
 
-                    <!-- Interactive Workout Schedule -->
-                    <section class="detail-section">
-                        <h2 class="detail-section-title">Sample Family Week</h2>
-                        <div class="workout-schedule-card">
-                            <div class="tab-nav">
-                                <button class="tab-btn active" data-tab="1">Day 1: Fun Circuit</button>
-                                <button class="tab-btn" data-tab="2">Day 2: Strength</button>
-                                <button class="tab-btn" data-tab="3">Day 3: Outing</button>
-                                <button class="tab-btn" data-tab="4">Day 4: Mobility</button>
-                            </div>
-
-                            <div class="tab-panes">
-                                <!-- Day 1 -->
-                                <div class="workout-pane active" id="day-1">
-                                    <div class="workout-pane-header">
-                                        <h4>Family Fun Circuit</h4>
-                                        <span class="workout-focus">Focus: Joint Active Play</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Animal Crawls (Bear & Crab)</h5>
-                                                <p class="exercise-notes">Excellent core and shoulder development for kids and parents alike.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">3 Rounds x 15m</span>
-                                                <p class="exercise-rest">60s rest</p>
-                                            </div>
-                                        </div>
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Bodyweight Squat Relay</h5>
-                                                <p class="exercise-notes">Quick-paced squats, tags partner. Safe and engaging.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">3 Rounds x 15 Squats</span>
-                                                <p class="exercise-rest">60s rest</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Day 2 -->
-                                <div class="workout-pane" id="day-2">
-                                    <div class="workout-pane-header">
-                                        <h4>Parent Strength & Kids Play</h4>
-                                        <span class="workout-focus">Focus: Parallel Tracks</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Parents: Dumbbell Thrusters</h5>
-                                                <p class="exercise-notes">Full body push-press complexes.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">4 Sets x 10 Reps</span>
-                                                <p class="exercise-rest">90s rest</p>
-                                            </div>
-                                        </div>
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Kids: Balance Beam & Obstacles</h5>
-                                                <p class="exercise-notes">Line walks, hops, and single leg holds to build coordination.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">20 Minutes</span>
-                                                <p class="exercise-rest">N/A</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Day 3 -->
-                                <div class="workout-pane" id="day-3">
-                                    <div class="workout-pane-header">
-                                        <h4>Active Outing</h4>
-                                        <span class="workout-focus">Focus: Exterior Cardio</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Structured Family Nature Hike</h5>
-                                                <p class="exercise-notes">Active walking in nature with minor elevations.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">45-60 Minutes</span>
-                                                <p class="exercise-rest">As needed</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Day 4 -->
-                                <div class="workout-pane" id="day-4">
-                                    <div class="workout-pane-header">
-                                        <h4>Family Core & Yoga</h4>
-                                        <span class="workout-focus">Focus: Calming Restoration</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Gentle Stretching Flow</h5>
-                                                <p class="exercise-notes">Hamstring stretches, child's pose, and down-dog sequences.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">20 Minutes</span>
-                                                <p class="exercise-rest">Slow</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-
                     <!-- Add-on Customization -->
                     <section class="detail-section">
                         <h2 class="detail-section-title">Premium Add-ons</h2>
                         <div class="addon-selection-list">
                             <!-- Add-on 1 -->
-                            <label class="addon-checkbox-card">
-                                <input type="checkbox" name="addons" value="physio" data-price="49">
+                            <label class="addon-checkbox-card coming-soon">
+                                <input type="checkbox" name="addons" value="physio" data-price="49" disabled>
                                 <div class="addon-card-inner">
                                     <div class="addon-card-info">
-                                        <h4>Physiotherapy Session</h4>
+                                        <h4>Physiotherapy Session <span class="addon-coming-soon-badge">Coming Soon</span></h4>
                                         <p>Virtual joint and posture screens for all members to prevent sports injuries.</p>
                                     </div>
                                     <div class="addon-card-right">
@@ -377,17 +261,17 @@
     <footer class="site-footer">
         <div class="footer-content">
             <div class="footer-brand">
-                <img src="assets/logo/SPHENIS%20LOGO%202026-01.png" alt="Sphenis" class="footer-logo">
+                <img src="../../assets/logo/sphenis-logo-footer.png" alt="Sphenis" class="footer-logo">
                 <p class="footer-desc">Master your environment with the stamina of a champion. Sphenis Performance Labs engineered the ultimate endurance and strength conditioning programs for athletes who demand more from their training.</p>
             </div>
             <div class="footer-links">
                 <div class="link-group">
                     <h4>Company</h4>
                     <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="index.html#programs">Programs</a></li>
-                        <li><a href="index.html#quiz">Quiz</a></li>
-                        <li><a href="admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a></li>
+                        <li><a href="../../index.html">Home</a></li>
+                        <li><a href="../../index.html#programs">Programs</a></li>
+                        <li><a href="../../index.html#quiz">Quiz</a></li>
+                        <li><a href="../admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a></li>
                     </ul>
                 </div>
             </div>
@@ -403,7 +287,7 @@
             <div class="modal-icon"><i data-lucide="check-circle-2"></i></div>
             <h3>FAMILY ACCOUNT CREATED</h3>
             <p>Welcome to Sphenis Family. Your transaction was processed successfully. Please check your inbox for instructions to customize individual family profiles, age brackets, and program guidelines.</p>
-            <a href="index.html" class="btn btn-primary" style="display: block; text-decoration: none;">Return Home</a>
+            <a href="../../index.html" class="btn btn-primary" style="display: block; text-decoration: none;">Return Home</a>
         </div>
     </div>
 
@@ -439,8 +323,8 @@
     </div>
 
     <!-- Scripts -->
-    <script src="main.js"></script>
-    <script src="program.js"></script>
+    <script src="../../js/main.js"></script>
+    <script src="../../js/program.js"></script>
     <script>
         lucide.createIcons();
     </script>

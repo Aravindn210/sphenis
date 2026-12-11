@@ -1,3 +1,18 @@
+# Agent & tooling
 .agents/
-.vscode/
 skills-lock.json
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporary files
+*.log
+npm-debug.log*

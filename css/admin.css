@@ -1,0 +1,354 @@
+/* ==========================================================================
+   SPHENIS | Admin Console Styles
+   ========================================================================== */
+
+.admin-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 120px 5% 60px;
+}
+
+.admin-header-section {
+    margin-bottom: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+@media (max-width: 640px) {
+    .admin-header-section {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+}
+
+.admin-title {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.5px;
+}
+
+.admin-subtitle {
+    font-size: 0.95rem;
+    color: var(--text-dim);
+}
+
+/* Stats Cards Row */
+.admin-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+@media (max-width: 768px) {
+    .admin-stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.admin-stat-card {
+    background: var(--bg-charcoal);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.admin-stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 3px;
+    height: 100%;
+    background: var(--accent);
+}
+
+.admin-stat-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    background: rgba(118, 159, 99, 0.1);
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.admin-stat-icon i,
+.admin-stat-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.admin-stat-info h3 {
+    font-size: 0.78rem;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 4px;
+    font-weight: 800;
+}
+
+.admin-stat-value {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--text-white);
+    line-height: 1.1;
+}
+
+/* Enrollees Table Layout */
+.admin-card-table {
+    background: var(--bg-charcoal);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 2rem;
+    overflow-x: auto;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    min-width: 800px;
+}
+
+.admin-table th {
+    font-family: var(--font-heading);
+    font-size: 0.72rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.admin-table td {
+    padding: 18px 16px;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.05);
+    font-size: 0.88rem;
+    color: var(--text-white);
+    vertical-align: middle;
+}
+
+.admin-table tr:last-child td {
+    border-bottom: none;
+}
+
+.admin-user-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.admin-user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.admin-user-details h4 {
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.admin-user-details p {
+    font-size: 0.75rem;
+    color: var(--text-dim);
+}
+
+.admin-program-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+}
+
+.admin-program-badge.elite {
+    border-color: #E5C158;
+    color: #E5C158;
+    background: rgba(229, 193, 88, 0.05);
+}
+
+.admin-program-badge.standard {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: rgba(118, 159, 99, 0.05);
+}
+
+.admin-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.admin-btn {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    border-radius: 6px;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-white);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.admin-btn:hover {
+    background: var(--accent);
+    color: var(--bg-dark);
+    border-color: var(--accent);
+    box-shadow: 0 0 10px var(--accent-glow);
+}
+
+.admin-btn.btn-delete:hover {
+    background: #ff4d4d;
+    border-color: #ff4d4d;
+    box-shadow: 0 0 10px rgba(255, 77, 77, 0.3);
+    color: var(--text-white);
+}
+
+.admin-btn i,
+.admin-btn svg {
+    width: 15px;
+    height: 15px;
+}
+
+/* Search input */
+.admin-search-wrapper {
+    position: relative;
+}
+
+.admin-search-input {
+    background: var(--bg-charcoal);
+    border: 1px solid var(--glass-border);
+    border-radius: 8px;
+    padding: 10px 16px 10px 40px;
+    color: var(--text-white);
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    outline: none;
+    width: 250px;
+    transition: var(--transition);
+}
+
+.admin-search-input:focus {
+    border-color: var(--accent);
+    width: 300px;
+}
+
+.admin-search-wrapper i,
+.admin-search-wrapper svg {
+    position: absolute;
+    left: 14px;
+    top: 12px;
+    width: 16px;
+    height: 16px;
+    color: var(--text-dim);
+}
+
+/* Edit User Modal Specifics */
+.admin-modal-form input,
+.admin-modal-form select {
+    background: var(--bg-dark);
+    border: 1px solid var(--glass-border);
+    border-radius: 6px;
+    padding: 12px;
+    color: var(--text-white);
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    outline: none;
+    transition: var(--transition);
+    width: 100%;
+}
+
+.admin-modal-form input:focus,
+.admin-modal-form select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 10px var(--accent-glow);
+}
+
+.admin-modal-form label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--text-dim);
+    margin-bottom: 6px;
+    display: inline-block;
+}
+
+/* Toast notifications */
+.toast-notification {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: var(--bg-charcoal);
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 100000;
+    box-shadow: 0 10px 30px var(--accent-glow);
+    transform: translateY(100px);
+    opacity: 0;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.toast-notification.active {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.toast-icon {
+    color: var(--accent);
+}
+
+.toast-text {
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+/* Responsive Form Rows for Admin Modal */
+.dash-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+    .dash-form-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .modal-card {
+        padding: 2rem 1.5rem !important;
+    }
+}

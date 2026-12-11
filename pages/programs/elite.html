@@ -11,8 +11,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="program.css">
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="../../css/program.css">
     
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -23,15 +23,15 @@
     <!-- Header/Navbar -->
     <header class="navbar">
         <div class="logo">
-            <a href="index.html">
-                <img src="assets/logo/SPHENIS%20LOGO%202026-06.png" alt="Sphenis Logo" class="main-logo">
+            <a href="../../index.html">
+                <img src="../../assets/logo/sphenis-logo-navbar.png" alt="Sphenis Logo" class="main-logo">
             </a>
         </div>
         <nav class="nav-menu">
             <ul>
-                <li><a href="index.html#programs">Programs</a></li>
-                <li><a href="index.html#quiz">Quiz</a></li>
-                <li><a href="index.html#pricing">Pricing</a></li>
+                <li><a href="../../index.html#programs">Programs</a></li>
+                <li><a href="../../index.html#quiz">Quiz</a></li>
+                <li><a href="../../index.html#pricing">Pricing</a></li>
             </ul>
         </nav>
         <div class="nav-cta" id="auth-nav-container">
@@ -44,12 +44,11 @@
 
     <main>
         <!-- Hero Banner -->
-        <section class="detail-hero" style="background-image: url('program_elite_1778701408629.png');">
+        <section class="detail-hero" style="background-image: url('../../assets/images/programs/elite.png');">
             <div class="detail-hero-content">
-                <a href="index.html#programs" class="back-link">
+                <a href="../../index.html#programs" class="back-link">
                     <i data-lucide="arrow-left"></i> Back to Programs
                 </a>
-                <span class="badge" style="background: var(--accent); color: var(--bg-dark);">VIP Tier</span>
                 <h1 class="detail-title">ELITE <span class="accent-text">COACHING</span></h1>
                 <p class="detail-subtitle">The Absolute Pinnacle of Human Coaching.</p>
             </div>
@@ -108,134 +107,12 @@
                             <!-- Pillar 4 -->
                             <div class="pillar-card">
                                 <div class="pillar-header">
-                                    <div class="pillar-icon" style="color: var(--accent);"><i data-lucide="heart-pulse"></i></div>
-                                    <h4>HRV & Wearable Integration</h4>
-                                </div>
-                                <p class="pillar-desc">Continuous feedback loop utilizing Oura, Whoop, or Apple Watch metrics to map recovery and prevent overtraining.</p>
-                            </div>
-
-                            <!-- Pillar 5 -->
-                            <div class="pillar-card">
-                                <div class="pillar-header">
                                     <div class="pillar-icon" style="color: var(--accent);"><i data-lucide="calendar"></i></div>
                                     <h4>Monthly Specialists</h4>
                                 </div>
                                 <p class="pillar-desc">Included monthly virtual consulting slots with physical therapists and registered nutritionists.</p>
                             </div>
 
-                            <!-- Pillar 6 -->
-                            <div class="pillar-card">
-                                <div class="pillar-header">
-                                    <div class="pillar-icon" style="color: var(--accent);"><i data-lucide="users"></i></div>
-                                    <h4>Elite Circle Access</h4>
-                                </div>
-                                <p class="pillar-desc">Private network access to online forums and in-person summits with other high-performance members.</p>
-                            </div>
-
-                        </div>
-                    </section>
-
-                    <!-- Interactive Workout Schedule -->
-                    <section class="detail-section">
-                        <h2 class="detail-section-title" style="border-color: var(--accent);">Sample Day Splits</h2>
-                        <div class="workout-schedule-card">
-                            <div class="tab-nav">
-                                <button class="tab-btn active" data-tab="1" style="background: transparent; color: var(--text-dim);" onmouseover="this.style.color='var(--text-white)'" onmouseout="if(!this.classList.contains('active'))this.style.color='var(--text-dim)'">Day 1: Power</button>
-                                <button class="tab-btn" data-tab="2" style="background: transparent; color: var(--text-dim);" onmouseover="this.style.color='var(--text-white)'" onmouseout="if(!this.classList.contains('active'))this.style.color='var(--text-dim)'">Day 2: Recovery</button>
-                                <button class="tab-btn" data-tab="3" style="background: transparent; color: var(--text-dim);" onmouseover="this.style.color='var(--text-white)'" onmouseout="if(!this.classList.contains('active'))this.style.color='var(--text-dim)'">Day 3: Strength</button>
-                            </div>
-
-                            <div class="tab-panes" style="margin-top: 1.5rem;">
-                                <!-- Day 1 -->
-                                <div class="workout-pane active" id="day-1">
-                                    <div class="workout-pane-header">
-                                        <h4>Neuromuscular Power</h4>
-                                        <span class="workout-focus" style="color: var(--accent);">Focus: Rate of Force Development</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Barbell Clean & Jerk</h5>
-                                                <p class="exercise-notes">Focus on rapid hip extension and solid landing position.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps" style="color: var(--accent);">5 Sets x 2 Reps (80% 1RM)</span>
-                                                <p class="exercise-rest">180s rest</p>
-                                            </div>
-                                        </div>
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Weighted Depth Box Jumps</h5>
-                                                <p class="exercise-notes">Step off box, rebound immediately with maximal vertical reach.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps" style="color: var(--accent);">4 Sets x 4 Reps</span>
-                                                <p class="exercise-rest">120s rest</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Day 2 -->
-                                <div class="workout-pane" id="day-2">
-                                    <div class="workout-pane-header">
-                                        <h4>Regenerative Active Recovery</h4>
-                                        <span class="workout-focus" style="color: var(--accent);">Focus: Parasympathetic Drive</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Contrasting Thermal Therapy</h5>
-                                                <p class="exercise-notes">Alternating: 15-min Sauna (90°C) followed by 3-min Ice Bath (4°C).</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps" style="color: var(--accent);">4 Cycles</span>
-                                                <p class="exercise-rest">Hydrate throughout</p>
-                                            </div>
-                                        </div>
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Guided Myofascial Release & Mobility Flow</h5>
-                                                <p class="exercise-notes">Target deep hip girdle release and spinal rotation.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps" style="color: var(--accent);">35 Minutes</span>
-                                                <p class="exercise-rest">N/A</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Day 3 -->
-                                <div class="workout-pane" id="day-3">
-                                    <div class="workout-pane-header">
-                                        <h4>Maximal Absolute Strength</h4>
-                                        <span class="workout-focus" style="color: var(--accent);">Focus: Mechanical Tension</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Barbell Back Squats</h5>
-                                                <p class="exercise-notes">Symmetric descent, drive through midfoot.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps" style="color: var(--accent);">4 Sets x 3 Reps (85% 1RM)</span>
-                                                <p class="exercise-rest">240s rest</p>
-                                            </div>
-                                        </div>
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Weighted Pull-Ups</h5>
-                                                <p class="exercise-notes">Full range retraction, controlled descent template.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps" style="color: var(--accent);">4 Sets x 5 Reps (Weighted)</span>
-                                                <p class="exercise-rest">180s rest</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
                         </div>
                     </section>
 
@@ -390,17 +267,17 @@
     <footer class="site-footer">
         <div class="footer-content">
             <div class="footer-brand">
-                <img src="assets/logo/SPHENIS%20LOGO%202026-01.png" alt="Sphenis" class="footer-logo">
+                <img src="../../assets/logo/sphenis-logo-footer.png" alt="Sphenis" class="footer-logo">
                 <p class="footer-desc">Master your environment with the stamina of a champion. Sphenis Performance Labs engineered the ultimate endurance and strength conditioning programs for athletes who demand more from their training.</p>
             </div>
             <div class="footer-links">
                 <div class="link-group">
                     <h4>Company</h4>
                     <ul>
-                        <li><a href="index.html" style="color: var(--text-dim);" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--text-dim)'">Home</a></li>
-                        <li><a href="index.html#programs" style="color: var(--text-dim);" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--text-dim)'">Programs</a></li>
-                        <li><a href="index.html#quiz" style="color: var(--text-dim);" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--text-dim)'">Quiz</a></li>
-                        <li><a href="admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a></li>
+                        <li><a href="../../index.html" style="color: var(--text-dim);" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--text-dim)'">Home</a></li>
+                        <li><a href="../../index.html#programs" style="color: var(--text-dim);" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--text-dim)'">Programs</a></li>
+                        <li><a href="../../index.html#quiz" style="color: var(--text-dim);" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--text-dim)'">Quiz</a></li>
+                        <li><a href="../admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a></li>
                     </ul>
                 </div>
             </div>
@@ -416,7 +293,7 @@
             <div class="modal-icon"><i data-lucide="crown"></i></div>
             <h3>APPLICATION UNDER REVIEW</h3>
             <p>Your Elite VIP Coaching Application has been securely registered in the Sphenis database. Our head coaching team will evaluate your physical profile, goals, and metrics. You will receive an email or WhatsApp contact within 24 hours to schedule your physical onboarding call.</p>
-            <a href="index.html" class="btn btn-primary" style="display: block; text-decoration: none; background: var(--accent); color: var(--bg-dark);">Return Home</a>
+            <a href="../../index.html" class="btn btn-primary" style="display: block; text-decoration: none; background: var(--accent); color: var(--bg-dark);">Return Home</a>
         </div>
     </div>
 
@@ -452,8 +329,8 @@
     </div>
 
     <!-- Scripts -->
-    <script src="main.js"></script>
-    <script src="program.js"></script>
+    <script src="../../js/main.js"></script>
+    <script src="../../js/program.js"></script>
     <script>
         // Update active tab buttons in script to support custom accent styling
         document.querySelectorAll('.tab-btn').forEach(btn => {

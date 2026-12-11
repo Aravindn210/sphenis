@@ -11,8 +11,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="program.css">
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="../../css/program.css">
     
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -23,15 +23,15 @@
     <!-- Header/Navbar -->
     <header class="navbar">
         <div class="logo">
-            <a href="index.html">
-                <img src="assets/logo/SPHENIS%20LOGO%202026-06.png" alt="Sphenis Logo" class="main-logo">
+            <a href="../../index.html">
+                <img src="../../assets/logo/sphenis-logo-navbar.png" alt="Sphenis Logo" class="main-logo">
             </a>
         </div>
         <nav class="nav-menu">
             <ul>
-                <li><a href="index.html#programs">Programs</a></li>
-                <li><a href="index.html#quiz">Quiz</a></li>
-                <li><a href="index.html#pricing">Pricing</a></li>
+                <li><a href="../../index.html#programs">Programs</a></li>
+                <li><a href="../../index.html#quiz">Quiz</a></li>
+                <li><a href="../../index.html#pricing">Pricing</a></li>
             </ul>
         </nav>
         <div class="nav-cta" id="auth-nav-container">
@@ -44,12 +44,11 @@
 
     <main>
         <!-- Hero Banner -->
-        <section class="detail-hero" style="background-image: url('program_fatloss.png');">
+        <section class="detail-hero" style="background-image: url('../../assets/images/programs/fatloss.png');">
             <div class="detail-hero-content">
-                <a href="index.html#programs" class="back-link">
+                <a href="../../index.html#programs" class="back-link">
                     <i data-lucide="arrow-left"></i> Back to Programs
                 </a>
-                <span class="badge">Recomposition</span>
                 <h1 class="detail-title">FITNESS & <br><span class="accent-text">FATLOSS</span></h1>
                 <p class="detail-subtitle">Shred the Excess. Command Your Energy.</p>
             </div>
@@ -109,7 +108,7 @@
                             <!-- Card 1: Fatloss & Weight management -->
                             <div class="program-card">
                                 <div class="card-image-wrapper">
-                                    <img src="assets/fatloss.png" alt="Fatloss & Weight management">
+                                    <img src="../../assets/images/training/fatloss.png" alt="Fatloss & Weight management">
                                 </div>
                                 <div class="card-content">
                                     <h3>Fatloss &amp; Weight management</h3>
@@ -121,7 +120,7 @@
                             <!-- Card 2: Cardiovascular Fitness -->
                             <div class="program-card">
                                 <div class="card-image-wrapper">
-                                    <img src="assets/cardio.png" alt="Cardiovascular Fitness">
+                                    <img src="../../assets/images/training/cardio.png" alt="Cardiovascular Fitness">
                                 </div>
                                 <div class="card-content">
                                     <h3>Cardiovascular Fitness</h3>
@@ -132,120 +131,16 @@
                         </div>
                     </section>
 
-                    <!-- Interactive Workout Schedule -->
-                    <section class="detail-section">
-                        <h2 class="detail-section-title">Sample Training Days</h2>
-                        <div class="workout-schedule-card">
-                            <div class="tab-nav">
-                                <button class="tab-btn active" data-tab="1">Day 1: HIRT</button>
-                                <button class="tab-btn" data-tab="2">Day 2: Recomp</button>
-                                <button class="tab-btn" data-tab="3">Day 3: Burn</button>
-                            </div>
-
-                            <div class="tab-panes">
-                                <!-- Day 1 -->
-                                <div class="workout-pane active" id="day-1">
-                                    <div class="workout-pane-header">
-                                        <h4>Metabolic Conditioning</h4>
-                                        <span class="workout-focus">Focus: EPOC Generation</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Kettlebell Swings</h5>
-                                                <p class="exercise-notes">Snap hips aggressively, engage core at top.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">4 Sets x 20 Reps</span>
-                                                <p class="exercise-rest">45s rest</p>
-                                            </div>
-                                        </div>
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Dumbbell Thrusters</h5>
-                                                <p class="exercise-notes">Full squat into overhead press in single motion.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">4 Sets x 12 Reps</span>
-                                                <p class="exercise-rest">60s rest</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Day 2 -->
-                                <div class="workout-pane" id="day-2">
-                                    <div class="workout-pane-header">
-                                        <h4>Lower Body Recomposition</h4>
-                                        <span class="workout-focus">Focus: Muscle Density</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Dumbbell Goblet Squats</h5>
-                                                <p class="exercise-notes">Control descent (3s down), explode up.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">3 Sets x 12 Reps</span>
-                                                <p class="exercise-rest">75s rest</p>
-                                            </div>
-                                        </div>
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Barbell Hip Thrusts</h5>
-                                                <p class="exercise-notes">Squeeze glutes at top for 2 seconds. Keep chin tucked.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">4 Sets x 15 Reps</span>
-                                                <p class="exercise-rest">90s rest</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Day 3 -->
-                                <div class="workout-pane" id="day-3">
-                                    <div class="workout-pane-header">
-                                        <h4>Full Body Fat Burner</h4>
-                                        <span class="workout-focus">Focus: Heart Rate Elevators</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Farmer's Carries</h5>
-                                                <p class="exercise-notes">Heavy dumbbells, step fast with rigid posture.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">4 Sets x 40m distance</span>
-                                                <p class="exercise-rest">60s rest</p>
-                                            </div>
-                                        </div>
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Burpee-to-Box-Jump</h5>
-                                                <p class="exercise-notes">Chest to ground, rebound and jump onto box.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">4 Sets x 10 Reps</span>
-                                                <p class="exercise-rest">90s rest</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-
                     <!-- Add-on Customization -->
                     <section class="detail-section">
                         <h2 class="detail-section-title">Add-on Upgrades</h2>
                         <div class="addon-selection-list">
                             <!-- Add-on 1 -->
-                            <label class="addon-checkbox-card">
-                                <input type="checkbox" name="addons" value="nutritionist" data-price="39">
+                            <label class="addon-checkbox-card coming-soon">
+                                <input type="checkbox" name="addons" value="nutritionist" data-price="39" disabled>
                                 <div class="addon-card-inner">
                                     <div class="addon-card-info">
-                                        <h4>Nutritionist Consultation</h4>
+                                        <h4>Nutritionist Consultation <span class="addon-coming-soon-badge">Coming Soon</span></h4>
                                         <p>Virtual 1-on-1 sessions to optimize micronutrients, fullness, and prep strategies.</p>
                                     </div>
                                     <div class="addon-card-right">
@@ -256,11 +151,11 @@
                             </label>
 
                             <!-- Add-on 2 -->
-                            <label class="addon-checkbox-card">
-                                <input type="checkbox" name="addons" value="physio" data-price="29">
+                            <label class="addon-checkbox-card coming-soon">
+                                <input type="checkbox" name="addons" value="physio" data-price="29" disabled>
                                 <div class="addon-card-inner">
                                     <div class="addon-card-info">
-                                        <h4>Physiotherapist Support</h4>
+                                        <h4>Physiotherapist Support <span class="addon-coming-soon-badge">Coming Soon</span></h4>
                                         <p>Corrective mobility plans to address joint load and pain during fat loss cycles.</p>
                                     </div>
                                     <div class="addon-card-right">
@@ -367,17 +262,17 @@
     <footer class="site-footer">
         <div class="footer-content">
             <div class="footer-brand">
-                <img src="assets/logo/SPHENIS%20LOGO%202026-01.png" alt="Sphenis" class="footer-logo">
+                <img src="../../assets/logo/sphenis-logo-footer.png" alt="Sphenis" class="footer-logo">
                 <p class="footer-desc">Master your environment with the stamina of a champion. Sphenis Performance Labs engineered the ultimate endurance and strength conditioning programs for athletes who demand more from their training.</p>
             </div>
             <div class="footer-links">
                 <div class="link-group">
                     <h4>Company</h4>
                     <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="index.html#programs">Programs</a></li>
-                        <li><a href="index.html#quiz">Quiz</a></li>
-                        <li><a href="admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a></li>
+                        <li><a href="../../index.html">Home</a></li>
+                        <li><a href="../../index.html#programs">Programs</a></li>
+                        <li><a href="../../index.html#quiz">Quiz</a></li>
+                        <li><a href="../admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a></li>
                     </ul>
                 </div>
             </div>
@@ -393,7 +288,7 @@
             <div class="modal-icon"><i data-lucide="check-circle-2"></i></div>
             <h3>REGISTRATION COMPLETE</h3>
             <p>Welcome to Sphenis Fitness & Fatloss. Your checkout was successful. Please check your email for the Onboarding Intake Form and your E-Book guide so we can initialize your conditioning coaching.</p>
-            <a href="index.html" class="btn btn-primary" style="display: block; text-decoration: none;">Return Home</a>
+            <a href="../../index.html" class="btn btn-primary" style="display: block; text-decoration: none;">Return Home</a>
         </div>
     </div>
 
@@ -429,8 +324,8 @@
     </div>
 
     <!-- Scripts -->
-    <script src="main.js"></script>
-    <script src="program.js"></script>
+    <script src="../../js/main.js"></script>
+    <script src="../../js/program.js"></script>
     <script>
         lucide.createIcons();
     </script>

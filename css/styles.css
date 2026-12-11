@@ -163,7 +163,7 @@ nav a:hover {
     align-items: center;
     padding: 0 10%;
     position: relative;
-    background-image: url('hero_athlete_1778701090959.png');
+    background-image: url('../assets/images/hero-athlete.png');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -693,6 +693,11 @@ nav a:hover {
     border-bottom: none;
     margin-bottom: 0;
     padding-bottom: 0;
+}
+
+.add-on-module.coming-soon {
+    opacity: 0.6;
+    cursor: not-allowed;
 }
 
 .add-on-icon {
@@ -1319,4 +1324,18 @@ body.loading {
 
 body.logged-in .floating-contact {
     display: flex !important;
+}
+
+/* ==========================================================================
+   SCROLL REVEAL ANIMATIONS
+   ========================================================================== */
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-active {
+    opacity: 1;
+    transform: translateY(0);
 }

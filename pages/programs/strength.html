@@ -11,8 +11,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="program.css">
+    <link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="../../css/program.css">
     
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -23,15 +23,15 @@
     <!-- Header/Navbar -->
     <header class="navbar">
         <div class="logo">
-            <a href="index.html">
-                <img src="assets/logo/SPHENIS%20LOGO%202026-06.png" alt="Sphenis Logo" class="main-logo">
+            <a href="../../index.html">
+                <img src="../../assets/logo/sphenis-logo-navbar.png" alt="Sphenis Logo" class="main-logo">
             </a>
         </div>
         <nav class="nav-menu">
             <ul>
-                <li><a href="index.html#programs">Programs</a></li>
-                <li><a href="index.html#quiz">Quiz</a></li>
-                <li><a href="index.html#pricing">Pricing</a></li>
+                <li><a href="../../index.html#programs">Programs</a></li>
+                <li><a href="../../index.html#quiz">Quiz</a></li>
+                <li><a href="../../index.html#pricing">Pricing</a></li>
             </ul>
         </nav>
         <div class="nav-cta" id="auth-nav-container">
@@ -44,12 +44,11 @@
 
     <main>
         <!-- Hero Banner -->
-        <section class="detail-hero" style="background-image: url('program_strength_1778701463579.png');">
+        <section class="detail-hero" style="background-image: url('../../assets/images/programs/strength.png');">
             <div class="detail-hero-content">
-                <a href="index.html#programs" class="back-link">
+                <a href="../../index.html#programs" class="back-link">
                     <i data-lucide="arrow-left"></i> Back to Programs
                 </a>
-                <span class="badge">Hypertrophy & Power</span>
                 <h1 class="detail-title">STRENGTH & <br><span class="accent-text">MUSCLE</span></h1>
                 <p class="detail-subtitle">Raw Power. Unyielding Mass.</p>
             </div>
@@ -122,7 +121,7 @@
                             <!-- Card 1: Muscle Building -->
                             <div class="program-card">
                                 <div class="card-image-wrapper">
-                                    <img src="assets/muscle.png" alt="Muscle Building">
+                                    <img src="../../assets/images/training/muscle.png" alt="Muscle Building">
                                 </div>
                                 <div class="card-content">
                                     <h3>Muscle Building</h3>
@@ -134,7 +133,7 @@
                             <!-- Card 2: Weight Gain -->
                             <div class="program-card">
                                 <div class="card-image-wrapper">
-                                    <img src="assets/weight_gain.png" alt="Weight Gain">
+                                    <img src="../../assets/images/training/weight-gain.png" alt="Weight Gain">
                                 </div>
                                 <div class="card-content">
                                     <h3>Weight Gain</h3>
@@ -146,147 +145,12 @@
                             <!-- Card 3: Strength Training -->
                             <div class="program-card">
                                 <div class="card-image-wrapper">
-                                    <img src="assets/strength.png" alt="Strength Training">
+                                    <img src="../../assets/images/training/strength.png" alt="Strength Training">
                                 </div>
                                 <div class="card-content">
                                     <h3>Strength Training</h3>
                                     <p>Progressive overloading on compound lifts designed to maximize absolute power and neural adaptations.</p>
                                     <span class="learn-more">Read More <i data-lucide="arrow-right"></i></span>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-
-                    <!-- Interactive Workout Schedule -->
-                    <section class="detail-section">
-                        <h2 class="detail-section-title">Sample Strength Split</h2>
-                        <div class="workout-schedule-card">
-                            <div class="tab-nav">
-                                <button class="tab-btn active" data-tab="1">Day 1: Max Lower</button>
-                                <button class="tab-btn" data-tab="2">Day 2: Max Upper</button>
-                                <button class="tab-btn" data-tab="3">Day 3: Hyper Lower</button>
-                                <button class="tab-btn" data-tab="4">Day 4: Hyper Upper</button>
-                            </div>
-
-                            <div class="tab-panes">
-                                <!-- Day 1 -->
-                                <div class="workout-pane active" id="day-1">
-                                    <div class="workout-pane-header">
-                                        <h4>Max Effort Lower</h4>
-                                        <span class="workout-focus">Focus: Absolute Strength</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Barbell Back Squats</h5>
-                                                <p class="exercise-notes">Descend below parallel. Maintain neutral lower back.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">5 Sets x 3 Reps (85% 1RM)</span>
-                                                <p class="exercise-rest">180s rest</p>
-                                            </div>
-                                        </div>
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Deficit Barbell Deadlifts</h5>
-                                                <p class="exercise-notes">Stand on a 2-inch block. Tighten lats before pull.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">3 Sets x 5 Reps (75% 1RM)</span>
-                                                <p class="exercise-rest">180s rest</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Day 2 -->
-                                <div class="workout-pane" id="day-2">
-                                    <div class="workout-pane-header">
-                                        <h4>Max Effort Upper</h4>
-                                        <span class="workout-focus">Focus: Pressing Power</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Barbell Bench Press</h5>
-                                                <p class="exercise-notes">Retract shoulder blades, plant feet firmly, drive up.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">5 Sets x 3 Reps (85% 1RM)</span>
-                                                <p class="exercise-rest">180s rest</p>
-                                            </div>
-                                        </div>
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Weighted Chin-Ups</h5>
-                                                <p class="exercise-notes">Full hang to chin over bar. Squeeze shoulder blades.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">4 Sets x 6 Reps (Weighted)</span>
-                                                <p class="exercise-rest">120s rest</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Day 3 -->
-                                <div class="workout-pane" id="day-3">
-                                    <div class="workout-pane-header">
-                                        <h4>Hypertrophy Lower</h4>
-                                        <span class="workout-focus">Focus: Volume & Pump</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Leg Press (Wide stance)</h5>
-                                                <p class="exercise-notes">Do not allow lower back to lift off pad.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">4 Sets x 12 Reps</span>
-                                                <p class="exercise-rest">90s rest</p>
-                                            </div>
-                                        </div>
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Dumbbell Romanian Deadlifts</h5>
-                                                <p class="exercise-notes">Slow stretch on hamstrings (3s down).</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">3 Sets x 10 Reps</span>
-                                                <p class="exercise-rest">90s rest</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Day 4 -->
-                                <div class="workout-pane" id="day-4">
-                                    <div class="workout-pane-header">
-                                        <h4>Hypertrophy Upper</h4>
-                                        <span class="workout-focus">Focus: Muscular Width & Density</span>
-                                    </div>
-                                    <div class="exercise-list">
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Incline Dumbbell Press</h5>
-                                                <p class="exercise-notes">45 degree bench incline. Keep elbows tucked.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">4 Sets x 10 Reps</span>
-                                                <p class="exercise-rest">90s rest</p>
-                                            </div>
-                                        </div>
-                                        <div class="exercise-item">
-                                            <div class="exercise-info">
-                                                <h5>Seated Cable Rows</h5>
-                                                <p class="exercise-notes">Squeeze mid-back at contraction. Controlled negative.</p>
-                                            </div>
-                                            <div class="exercise-stats">
-                                                <span class="exercise-sets-reps">3 Sets x 12 Reps</span>
-                                                <p class="exercise-rest">75s rest</p>
-                                            </div>
-                                        </div>
-                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -342,11 +206,11 @@
                             </label>
 
                             <!-- Add-on 4 -->
-                            <label class="addon-checkbox-card coming-soon">
-                                <input type="checkbox" name="addons" value="sleep" data-price="15" disabled>
+                            <label class="addon-checkbox-card">
+                                <input type="checkbox" name="addons" value="sleep" data-price="15">
                                 <div class="addon-card-inner">
                                     <div class="addon-card-info">
-                                        <h4>Sleep & Recovery Optimisation Guide <span class="addon-coming-soon-badge">Coming Soon</span></h4>
+                                        <h4>Sleep & Recovery Optimisation Guide</h4>
                                         <p>Establishing sleep cycles and cold contrast templates to maximize testosterone and growth hormone output.</p>
                                     </div>
                                     <div class="addon-card-right">
@@ -422,17 +286,17 @@
     <footer class="site-footer">
         <div class="footer-content">
             <div class="footer-brand">
-                <img src="assets/logo/SPHENIS%20LOGO%202026-01.png" alt="Sphenis" class="footer-logo">
+                <img src="../../assets/logo/sphenis-logo-footer.png" alt="Sphenis" class="footer-logo">
                 <p class="footer-desc">Master your environment with the stamina of a champion. Sphenis Performance Labs engineered the ultimate endurance and strength conditioning programs for athletes who demand more from their training.</p>
             </div>
             <div class="footer-links">
                 <div class="link-group">
                     <h4>Company</h4>
                     <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="index.html#programs">Programs</a></li>
-                        <li><a href="index.html#quiz">Quiz</a></li>
-                        <li><a href="admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a></li>
+                        <li><a href="../../index.html">Home</a></li>
+                        <li><a href="../../index.html#programs">Programs</a></li>
+                        <li><a href="../../index.html#quiz">Quiz</a></li>
+                        <li><a href="../admin.html" style="color: var(--accent); font-weight: 700;">Admin Portal</a></li>
                     </ul>
                 </div>
             </div>
@@ -448,7 +312,7 @@
             <div class="modal-icon"><i data-lucide="check-circle-2"></i></div>
             <h3>ENROLLMENT SUCCESSFUL</h3>
             <p>Welcome to Sphenis Strength & Muscle. Your transaction was processed successfully. Please check your inbox for instructions to upload your baseline 1RM videos and customize your coaching program macros.</p>
-            <a href="index.html" class="btn btn-primary" style="display: block; text-decoration: none;">Return Home</a>
+            <a href="../../index.html" class="btn btn-primary" style="display: block; text-decoration: none;">Return Home</a>
         </div>
     </div>
 
@@ -484,8 +348,8 @@
     </div>
 
     <!-- Scripts -->
-    <script src="main.js"></script>
-    <script src="program.js"></script>
+    <script src="../../js/main.js"></script>
+    <script src="../../js/program.js"></script>
     <script>
         lucide.createIcons();
     </script>

@@ -3,12 +3,17 @@
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
+    const adminScript = document.querySelector('script[src*="js/admin.js"]');
+    const ROOT_PATH = adminScript
+        ? adminScript.getAttribute('src').replace(/js\/admin\.js(\?.*)?$/, '')
+        : '../';
+
     // --- Admin Security Gate Check ---
     const isLoggedIn = localStorage.getItem('sphenis_logged_in') === 'true';
     const activeEmail = localStorage.getItem('sphenis_email') || '';
     if (!isLoggedIn || activeEmail.toLowerCase() !== 'admin@sphenis.com') {
         alert('Access denied. Administrator credentials required.');
-        window.location.href = 'index.html';
+        window.location.href = `${ROOT_PATH}index.html`;
         return;
     }
 
@@ -288,7 +293,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (currentSessionEmail && currentSessionEmail.toLowerCase() === emailVal.toLowerCase()) {
             localStorage.setItem('sphenis_logged_in', 'false');
             alert('You deleted your own active profile. Logging out.');
-            window.location.href = 'index.html';
+            window.location.href = `${ROOT_PATH}index.html`;
             return;
         }
 

@@ -1,4 +1,10 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // Resolve project root dynamically so routes work from any folder depth
+    const mainScript = document.querySelector('script[src*="js/main.js"]');
+    const ROOT_PATH = mainScript
+        ? mainScript.getAttribute('src').replace(/js\/main\.js(\?.*)?$/, '')
+        : '';
+
     // Seed default mock users if not present in localStorage
     if (!localStorage.getItem('sphenis_users_list')) {
         const defaultUsers = [
@@ -124,7 +130,7 @@ document.addEventListener('DOMContentLoaded', () => {
             quizSection.scrollIntoView({ behavior: 'smooth' });
         } else {
             // If on a subpage, redirect to index.html#quiz
-            window.location.href = 'index.html#quiz';
+            window.location.href = `${ROOT_PATH}index.html#quiz`;
         }
     };
 
@@ -250,32 +256,32 @@ document.addEventListener('DOMContentLoaded', () => {
                     basic: {
                         title: 'BASIC PROGRAM',
                         desc: 'The perfect match to kickstart your journey. Focused on core movement habits, structured baseline training, and a fixed diet framework to build a sustainable, bulletproof foundation.',
-                        link: 'program-basic.html'
+                        link: `${ROOT_PATH}pages/programs/basic.html`
                     },
                     performance: {
                         title: 'PERFORMANCE & ENDURANCE',
                         desc: 'Engineered for athletes seeking high aerobic/anaerobic capacity and physical resilience. Focuses on VO2 max thresholds, carbohydrate-cycling nutrition, and high-intensity resistance splits.',
-                        link: 'program-performance.html'
+                        link: `${ROOT_PATH}pages/programs/performance.html`
                     },
                     fatloss: {
                         title: 'FITNESS & FATLOSS',
                         desc: 'Tailored specifically for body recomposition and metabolic rate acceleration. Blends high-intensity resistance intervals with precise calorie tracking assistance and active coaching.',
-                        link: 'program-fatloss.html'
+                        link: `${ROOT_PATH}pages/programs/fatloss.html`
                     },
                     strength: {
                         title: 'STRENGTH & MUSCLE',
                         desc: 'For those who want to lift heavier and build raw physical mass. Targets progressive overload benchmarks (squat/bench/deadlift), lifting form video reviews, and positive nitrogen meal strategies.',
-                        link: 'program-strength.html'
+                        link: `${ROOT_PATH}pages/programs/strength.html`
                     },
                     family: {
                         title: 'FAMILY FITNESS PLAN',
                         desc: 'The ultimate roadmap for a healthy household. Provides age-appropriate, goal-specific routines for every member, from fun active play for kids to structured lifting for parents.',
-                        link: 'program-family.html'
+                        link: `${ROOT_PATH}pages/programs/family.html`
                     },
                     elite: {
                         title: 'ELITE COACHING',
                         desc: 'Our flagship 1-on-1 performance program. Features blood-panel informed diets, 24/7 direct communication with master coaches, daily HRV analysis, and monthly specialist consultations.',
-                        link: 'program-elite.html'
+                        link: `${ROOT_PATH}pages/programs/elite.html`
                     }
                 };
 
@@ -369,7 +375,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const currentUsername = localStorage.getItem('sphenis_username') || 'Member';
                 if (currentEmail.toLowerCase() === 'admin@sphenis.com') {
                     authContainer.innerHTML = `
-                        <a href="admin.html" class="btn btn-outline" style="margin-right: 10px;">Admin Console</a>
+                        <a href="${ROOT_PATH}pages/admin.html" class="btn btn-outline" style="margin-right: 10px;">Admin Console</a>
                         <button class="btn btn-outline" id="logout-btn">Log Out</button>
                     `;
                 } else {
@@ -427,7 +433,7 @@ document.addEventListener('DOMContentLoaded', () => {
         updateAuthUI(false);
         // If on admin console, redirect to home
         if (window.location.pathname.includes('admin.html')) {
-            window.location.href = 'index.html';
+            window.location.href = `${ROOT_PATH}index.html`;
         } else {
             window.location.reload();
         }
@@ -457,7 +463,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
                 loginForm.reset();
                 
-                window.location.href = 'admin.html';
+                window.location.href = `${ROOT_PATH}pages/admin.html`;
                 return;
             }
             
@@ -530,21 +536,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const isUserLoggedIn = localStorage.getItem('sphenis_logged_in') === 'true';
     updateAuthUI(isUserLoggedIn);
 });
-
-// Add these styles dynamically for reveal effect
-const style = document.createElement('style');
-style.textContent = `
-    .reveal-on-scroll {
-        opacity: 0;
-        transform: translateY(30px);
-        transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .reveal-active {
-        opacity: 1;
-        transform: translateY(0);
-    }
-`;
-document.head.appendChild(style);
 
 // --- Preloader Dismissal (Cinematic Shutter & Counter) ---
 window.addEventListener('load', () => {
